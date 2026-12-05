@@ -1,6 +1,13 @@
 {
  "posts": [
   {
+   "id": "nasa-climate-numbers",
+   "title": "Climate change, in NASA's own numbers",
+   "link": "https://msalah3003-blip.github.io/oneworld-explained/nasa-climate-numbers.html",
+   "platform": "github-pages",
+   "published_at": "2026-12-05T19:00:00+02:00"
+  },
+  {
    "id": "why-sky-is-blue",
    "title": "Why the sky is blue, and why sunsets turn red",
    "link": "https://msalah3003-blip.github.io/oneworld-explained/why-sky-is-blue.html",
