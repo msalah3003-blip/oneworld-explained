@@ -1,3 +1,11 @@
 {
- "posts": []
+ "posts": [
+  {
+   "id": "why-sky-is-blue",
+   "title": "Why the sky is blue, and why sunsets turn red",
+   "link": "https://msalah3003-blip.github.io/oneworld-explained/why-sky-is-blue.html",
+   "platform": "github-pages",
+   "published_at": "2026-12-05T17:55:00+02:00"
+  }
+ ]
 }
