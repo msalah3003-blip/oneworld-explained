@@ -56,26 +56,13 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid #cfe0e5;font-size:.
 
 <nav><a href="https://msalah3003-blip.github.io/">All channels</a></nav>
 <main>
-<h2>Articles</h2>
-<ul id="posts"><li><a href="https://msalah3003-blip.github.io/oneworld-explained/roman-first-images.html">Roman's first images: seven views, and the numbers behind them</a></li><li><a href="https://msalah3003-blip.github.io/oneworld-explained/uk-social-media-ban-2027.html">Britain's under-16 social media ban starts in May</a></li><li><a href="https://msalah3003-blip.github.io/oneworld-explained/nasa-climate-numbers.html">Climate change, in NASA's own numbers</a></li><li><a href="https://msalah3003-blip.github.io/oneworld-explained/why-sky-is-blue.html">Why the sky is blue, and why sunsets turn red</a></li></ul>
+<h2>Pages on this site</h2>
+<ul id="posts"><li><a href="https://msalah3003-blip.github.io/oneworld-explained/roman-first-images.html">Roman's first images: seven views, and the numbers behind them</a></li><li><a href="https://msalah3003-blip.github.io/oneworld-explained/uk-social-media-ban-2027.html">Britain's under-16 social media ban starts in May</a></li><li><a href="https://msalah3003-blip.github.io/oneworld-explained/nasa-climate-numbers.html">Climate change, in NASA's own numbers</a></li><li><a href="https://msalah3003-blip.github.io/oneworld-explained/why-sky-is-blue.html">Why the sky is blue, and why sunsets turn red</a></li><li><a href="https://msalah3003-blip.github.io/oneworld-explained/why-lightning-before-thunder.html">Why you see the flash before you hear the thunder</a></li></ul>
 <noscript>
 <ul id="posts-static">
 </ul>
 </noscript>
-<h2>المقالات</h2>
-<p class="note">أحدث ما نُشر على المدونة العربية «عالم واحد»، بنفس الترتيب الزمني وبتواريخه.</p>
-<ul dir="rtl" id="feed-arts" data-blog="ulum-basita-science" data-mode="list">
-<li><a href="https://ulum-basita-science.blogspot.com/2026/12/blog-post_06.html">ليه البحر مالح؟ الحكاية تبدأ من الصخر مش من الماء</a> <span class="note">6 ديسمبر 2026</span></li>
-<li><a href="https://ulum-basita-science.blogspot.com/2026/12/blog-post_189.html">الأرض تدور بنا بسرعة صاروخ، فلماذا لا نشعر بشيء؟</a> <span class="note">4 ديسمبر 2026</span></li>
-<li><a href="https://ulum-basita-science.blogspot.com/2026/12/blog-post_04.html">لماذا تومض النجوم في الليل؟</a> <span class="note">4 ديسمبر 2026</span></li>
-<li><a href="https://ulum-basita-science.blogspot.com/2026/12/blog-post_824.html">ليه اليوم على الزهرة أطول من سنتها؟</a> <span class="note">3 ديسمبر 2026</span></li>
-<li><a href="https://ulum-basita-science.blogspot.com/2026/12/blog-post_161.html">كيف تعمل البطارية؟ من التفاعل الكيميائي إلى الكهرباء</a> <span class="note">3 ديسمبر 2026</span></li>
-<li><a href="https://ulum-basita-science.blogspot.com/2026/12/blog-post_595.html">لماذا تتجعد أصابعنا في الماء؟</a> <span class="note">3 ديسمبر 2026</span></li>
-<li><a href="https://ulum-basita-science.blogspot.com/2026/12/blog-post_373.html">لماذا نسمع الصدى وكيف يعمل؟</a> <span class="note">3 ديسمبر 2026</span></li>
-<li><a href="https://ulum-basita-science.blogspot.com/2026/12/blog-post_993.html">ماذا يحدث لجسمك وعقلك أثناء النوم؟</a> <span class="note">3 ديسمبر 2026</span></li>
-<li><a href="https://ulum-basita-science.blogspot.com/2026/12/blog-post_52.html">لماذا نتثاءب؟ ما الذي يقوله العلم وما لا يعرفه</a> <span class="note">3 ديسمبر 2026</span></li>
-<li><a href="https://ulum-basita-science.blogspot.com/2026/12/blog-post_684.html">كيف يتكوّن قوس قزح ولماذا يظهر بشكل قوس؟</a> <span class="note">3 ديسمبر 2026</span></li>
-</ul>
+
 <p><a href="https://ulum-basita-science.blogspot.com/">كل المقالات على المدونة</a></p>
 <h2>The idea</h2>
 <p>Every piece here answers one question people actually ask, gives the number that matters, and names the source it came from. No padding, and no advice without evidence.</p>
@@ -137,56 +124,7 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid #cfe0e5;font-size:.
 </script>
 
 
-<script>
-/* المقالات: newest posts read from the blog's own feed at load time.
-   The list already in the page is the fallback if the feed does not answer. */
-(function () {
-  var box = document.getElementById('feed-arts');
-  if (!box) return;
-  var blog = box.getAttribute('data-blog');
-  if (!blog) return;
-  var mode = box.getAttribute('data-mode') || 'arts';
-  var months = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
-  var esc = function (s) {
-    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-  };
-  var iso = function (s) {
-    return s.replace(/[A-Za-z][A-Za-z0-9]*(?:[ .'\-][A-Za-z0-9]+)*/g, function (m) {
-      return '<bdi dir="ltr">' + m + '</bdi>';
-    });
-  };
-  var cb = 'owFeed' + Math.floor(Math.random() * 1e9);
-  var el = document.createElement('script');
-  var timer = setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 7000);
-  window[cb] = function (data) {
-    clearTimeout(timer);
-    if (el.parentNode) el.parentNode.removeChild(el);
-    try {
-      var entries = (data && data.feed && data.feed.entry) || [];
-      if (!entries.length) return;
-      var out = '';
-      for (var i = 0; i < entries.length && i < 10; i++) {
-        var e = entries[i], link = '', L = e.link || [];
-        for (var j = 0; j < L.length; j++) { if (L[j].rel === 'alternate') { link = L[j].href; break; } }
-        var title = e.title && e.title.$t;
-        if (!link || !title) continue;
-        var d = ((e.published && e.published.$t) || '').slice(0, 10).split('-');
-        var date = d.length === 3 ? (+d[2]) + ' ' + months[(+d[1]) - 1] + ' ' + d[0] : '';
-        if (mode === 'list') {
-          out += '<li><a href="' + link + '">' + iso(esc(title)) + '</a> <span class="note">' + date + '</span></li>';
-        } else {
-          out += '<a href="' + link + '" target="_blank" rel="noopener"><strong>' + iso(esc(title)) +
-                 '</strong><span>' + date + '</span></a>';
-        }
-      }
-      if (out) box.innerHTML = out;
-    } catch (err) { /* keep the fallback list */ }
-  };
-  el.src = 'https://' + blog + '.blogspot.com/feeds/posts/default?alt=json-in-script&max-results=10&callback=' + cb;
-  el.onerror = function () { clearTimeout(timer); if (el.parentNode) el.parentNode.removeChild(el); };
-  document.body.appendChild(el);
-})();
-</script>
+
 <div id="ow-network" style="max-width:1000px;margin:36px auto 18px;padding:20px 18px 0;border-top:1px solid rgba(128,128,128,.32);text-align:center;font-size:15px;line-height:1.9">
 <div style="font-weight:700;font-size:17px">ONE WORLD</div>
 <div class="footer-links" style="margin-top:10px;opacity:.85"><a href="https://msalah3003-blip.github.io/oneworld-explained/about.html">About this site</a> · <a href="https://msalah3003-blip.github.io/oneworld-explained/privacy.html">Privacy</a> · <a href="https://msalah3003-blip.github.io/oneworld-explained/disclaimer.html">Disclaimer</a> · <a href="https://msalah3003-blip.github.io/">All sites</a> · <a href="https://msalah3003-blip.github.io/about/">About</a> · <a href="https://msalah3003-blip.github.io/#channels">Channels</a> · <a href="https://msalah3003-blip.github.io/#blogs">Blogs</a></div>
