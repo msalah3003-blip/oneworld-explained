@@ -1,0 +1,34 @@
+/* One World Explained - one stylesheet for the whole site */
+body{margin:0;background:#f6fbfb;color:#16202b;font-family:"IBM Plex Sans","Liberation Sans",system-ui,sans-serif;line-height:1.75}
+nav{padding:14px 20px;background:#0F4C5C;font-size:.95rem}
+nav a{color:#ffffff;text-decoration:none;margin-right:18px}
+nav a.brand{color:#FFC440;font-weight:600}
+main{max-width:720px;margin:0 auto;padding:30px 20px 64px}
+h1{font-size:1.75rem;line-height:1.35;margin:0 0 22px;color:#0F4C5C}
+h3{font-size:1.12rem;margin:30px 0 8px;color:#0F4C5C}
+p{margin:0 0 16px;font-size:1.05rem}
+ul{padding-left:22px;margin:0 0 18px}
+li{margin-bottom:8px}
+a{color:#0F4C5C;word-break:break-word}
+footer{margin-top:40px;padding-top:18px;border-top:2px solid #FFC440;font-size:.9rem;color:#4c5c66}
+figure{margin:26px 0 30px}
+figcaption{font-size:.86rem;color:#4c5c66;margin-top:8px;line-height:1.5}
+
+/* home page */
+body.home{margin:0;background:#f5f8f9;color:#0e2a33;font-family:"Liberation Sans","DejaVu Sans",system-ui,sans-serif;line-height:1.75}
+body.home header{background:#0f4c5c;color:#fff;padding:28px 20px}
+body.home header h1{margin:0;font-size:1.6rem}
+body.home header p{margin:6px 0 0;opacity:.9}
+body.home nav{padding:14px 20px;background:#e4eef1;font-size:.95rem}
+body.home nav a{color:#0f4c5c;text-decoration:none;margin-right:16px}
+body.home h2{font-size:1.2rem;margin:28px 0 10px}
+body.home footer{margin-top:40px;padding-top:18px;border-top:1px solid #cfe0e5;font-size:.9rem;color:#5b7480}
+.note{color:#5b7480;font-size:.95rem}
+.svc{margin:44px 0 0;padding:22px 22px 18px;border:1px solid rgba(128,128,128,.35);border-radius:14px}
+.svc h2{margin-top:0}
+.svc .lead{margin:6px 0 0}
+.svc ul{margin:14px 0 0;padding-inline-start:20px}
+.svc li{margin:0 0 10px}
+.svc-links{margin:16px 0 0;font-size:15px;opacity:.92}
+.svc-links a{margin-inline-end:4px}
+.ow-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
