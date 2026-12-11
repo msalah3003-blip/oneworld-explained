@@ -1,6 +1,27 @@
 {
  "posts": [
   {
+   "id": "nasdaq100-ai-inclusion",
+   "title": "An AI company joins the Nasdaq-100: what changes on 21 December",
+   "link": "https://msalah3003-blip.github.io/oneworld-explained/nasdaq100-ai-inclusion.html",
+   "platform": "github-pages",
+   "published_at": "2026-12-11T14:20:00+02:00"
+  },
+  {
+   "id": "egx30-liquidity-stall",
+   "title": "When the market stops deciding: Egypt's EGX30 and the liquidity problem",
+   "link": "https://msalah3003-blip.github.io/oneworld-explained/egx30-liquidity-stall.html",
+   "platform": "github-pages",
+   "published_at": "2026-12-11T14:20:00+02:00"
+  },
+  {
+   "id": "nikkei-one-chip-sector",
+   "title": "Why one chip stock can move an entire stock index",
+   "link": "https://msalah3003-blip.github.io/oneworld-explained/nikkei-one-chip-sector.html",
+   "platform": "github-pages",
+   "published_at": "2026-12-11T14:20:00+02:00"
+  },
+  {
    "id": "roman-first-images",
    "title": "Roman's first images: seven views, and the numbers behind them",
    "link": "https://msalah3003-blip.github.io/oneworld-explained/roman-first-images.html",
