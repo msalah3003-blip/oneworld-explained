@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<link rel="icon" href="https://msalah3003-blip.github.io/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="https://msalah3003-blip.github.io/assets/brand/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="https://msalah3003-blip.github.io/assets/brand/favicon-180.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why a robot is tested in a computer before it is built — One World Explained</title>
+<meta name="description" content="AMD bought Robotec.ai on 7 December 2026 to put simulation inside its chip business. The useful question is not the price but what simulation actually proves. · One World Explained">
+<meta property="og:title" content="Why a robot is tested in a computer before it is built — One World Explained">
+<meta property="og:description" content="AMD bought Robotec.ai on 7 December 2026 to put simulation inside its chip business. The useful question is not the price but what simulation actually proves.">
+<meta property="og:image" content="https://msalah3003-blip.github.io/oneworld-explained/3-why-sky-is-blue-card.png">
+<meta property="og:type" content="article">
+<link rel="icon" type="image/png" sizes="32x32" href="https://msalah3003-blip.github.io/oneworld-explained/brand/6-logo-icon-32-a0525ce8.png">
+<link rel="icon" type="image/png" sizes="48x48" href="https://msalah3003-blip.github.io/oneworld-explained/brand/5-logo-icon-48-a2dc329b.png">
+<link rel="icon" type="image/png" sizes="1024x1024" href="https://msalah3003-blip.github.io/oneworld-explained/brand/7-logo-icon-1024-c305c80e.png">
+<link rel="stylesheet" href="https://msalah3003-blip.github.io/oneworld-explained/style.css">
+<link rel="canonical" href="https://msalah3003-blip.github.io/oneworld-explained/robot-simulation.html">
+<link rel="alternate" hreflang="ar" href="https://msalah3003-blip.github.io/oneworld-explained/why-sky-is-blue.html">
+<link rel="alternate" hreflang="x-default" href="https://msalah3003-blip.github.io/oneworld-explained/nikkei-one-chip-sector.html">
+</head>
+<body>
+<nav class="ow-lang" aria-label="Language" dir="ltr" style="padding:10px 16px;font:14px/1.6 system-ui,sans-serif;text-align:center;background:#eef3f5;color:#1a1a1a;border-bottom:1px solid #dbe4e8"><span class="ow-lang-on" aria-current="true" style="font-weight:700">English</span> · <a href="https://msalah3003-blip.github.io/" hreflang="ar" lang="ar">العربية</a></nav>
+
+<nav><a class="brand" href="https://msalah3003-blip.github.io/oneworld-explained/"><img src="https://msalah3003-blip.github.io/oneworld-explained/brand/7-logo-icon-1024-c305c80e.png" width="40" height="40" alt="" style="width:40px;height:40px;border-radius:10px;vertical-align:middle;margin-inline-end:10px">One World</a><a href="https://msalah3003-blip.github.io/">All channels</a></nav>
+<main>
+<h1>Why a robot is tested in a computer before it is built</h1>
+<p class="lead">On 7 December 2026 AMD announced it had acquired Robotec.ai, a company that builds end-to-end robotics simulation. AMD did not disclose the price. The acquisition is small next to the chip deals of the last two years, but it points at a question that decides how robots get built: how do you test a machine before you pay to build it?</p>
+
+<h2>What simulation is for</h2>
+<p>AMD's release states the case plainly: as AI moves into the physical world, reliable robots need extensive testing across complex and unpredictable environments, and simulation lets developers evaluate operating conditions, identify potential failures and refine systems before deployment.</p>
+<p>That is the whole argument in one sentence. A robot tested in a warehouse is tested once, under the conditions of that day. A robot tested in a simulator is tested a thousand times, including in conditions you would never stage on purpose.</p>
+
+<h2>The engineering trade-off AMD named</h2>
+<p>In the same release, Salil Raje, senior vice president and general manager of AMD's Adaptive and Embedded Computing Group, described the decision that simulation is meant to answer: some processing has to happen close to a sensor or a motor, while other decisions require the robot to combine inputs from several parts of the system, and how that work is divided changes how fast the robot responds and how much power it uses.</p>
+<p>Every real robot carries that question. Compute on the device or on a server? Each choice costs speed or power, and the cheapest way to compare them is to run both in simulation before a single board is manufactured.</p>
+
+<h2>Why a chip company buys a simulator</h2>
+<p>The tool a developer learns on tends to follow them. A simulator that runs well on one vendor's hardware becomes part of how a team chooses hardware years later. That is why the fight now runs across three layers: the chips that run the models, the software used to train them, and the tools used to test everything before production.</p>
+<p>The third layer is the least visible and arguably the most durable. It does not sell to consumers, and it does not appear in benchmark charts, but it decides what engineers spend their days inside.</p>
+
+<h2>What the announcement does not say</h2>
+<p>No price. No timeline for folding Robotec.ai's tools into AMD products. No statement on whether the tools will keep working on competitors' hardware or on open simulation platforms as they do today.</p>
+<p>Those three gaps matter more than the headline. If the tools stay open and portable, the deal is a technical addition. If they narrow to AMD hardware, it is a change in how a slice of robotics development gets done.</p>
+
+<h2>How to read robotics claims from now on</h2>
+<p>The useful question about any new robot is not whether it looks human. It is where it was tested and how many times. A system trained across a wide simulation and a limited set of real runs knows the situations it rehearsed and nothing else. That distinction separates a demo from a product.</p>
+<p>For readers following the sector, the number to watch is not the purchase price. It is how many scenarios a team can run safely before shipping, and whether the tooling that makes that possible stays open.</p>
+
+<h2>What a simulator actually contains</h2>
+<p>Three parts do the work. The first is a digital twin: a virtual copy of the place or the machine, with dimensions, distances and physical behaviour. The second is physics: gravity, friction and collision are computed rather than assumed, so the robot does not learn to move in a world that does not exist.</p>
+<p>The third is a closed loop. Rather than stepping through a script, the real controller is wired to the simulator, the simulator feeds it synthetic sensor data, and the output goes back to the controller the way a real sensor would send it. That loop is what separates a test from a slideshow.</p>
+
+<h2>Where simulation lies</h2>
+<p>A simulator is only as honest as the physics and sensors modelled inside it. If it assumes a flat floor or constant lighting, the robot learns a world nobody lives in. The gap between a good simulator and a weak one is not visual fidelity; it is the number of conditions it can represent without misleading the developer.</p>
+<p>This is also why simulation does not replace real testing. It reduces the number of expensive real trials and reorders them: the simulator catches the obvious failures cheaply, and the field confirms the rest. A team that ships on simulation alone is guessing with extra steps.</p>
+
+<h2>The cost of skipping it</h2>
+<p>Physical testing has three costs that do not shrink: time, hardware and risk. A test rig runs one scenario at a time, a prototype costs money each time it breaks, and some failure modes are too dangerous to stage on purpose. Simulation attacks all three at once, which is why it moved from a research tool to a line item in chip companies' acquisition strategies.</p>
+<p>The same logic explains why the tools layer attracts buyers now rather than in five years. Whoever owns the testing environment sees which architectures developers are choosing long before those choices show up in sales.</p>
+
+<h2>What to watch next</h2>
+<p>Two signals will settle the meaning of this deal. First, whether Robotec.ai's tools remain usable on hardware AMD does not sell. Second, whether AMD publishes simulation benchmarks that let an outside team compare its chips against alternatives on identical scenarios. Openness on both would suggest a platform play; silence on both would suggest a lock-in play.</p>
+<p class="src">Source: <a href="https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/" rel="noopener">AMD Newsroom — AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation</a>, published 7 December 2026 · read 11 December 2026.</p>
+</main>
+<div id="ow-network" style="max-width:1000px;margin:36px auto 18px;padding:20px 18px 0;border-top:1px solid rgba(128,128,128,.32);text-align:center;font-size:15px;line-height:1.9;direction:rtl">
+<div style="font-weight:700;font-size:17px">عالم واحد</div>
+<div style="font-size:12px;letter-spacing:.14em;opacity:.65;margin-top:2px">ONE WORLD</div>
+<div style="margin-top:10px;opacity:.85"><a href="https://msalah3003-blip.github.io/">كل المواقع</a> · <a href="https://msalah3003-blip.github.io/about/">من نحن</a> · <a href="https://msalah3003-blip.github.io/#channels">القنوات</a> · <a href="https://msalah3003-blip.github.io/#blogs">المدونات</a></div>
+<div style="margin-top:8px;font-size:13px;opacity:.6">مواقع وقنوات تشرح العلوم والتاريخ والقصص واللغة والتقنية ببساطة، ومعظم المقالات تذكر مصدرها.</div>
+</div>
+<script src="https://msalah3003-blip.github.io/i18n.js?v=7443d7a2" defer></script>
+</body>
+</html>

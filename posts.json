@@ -1,6 +1,13 @@
 {
  "posts": [
   {
+   "id": "robot-simulation",
+   "title": "Why a robot is tested in a computer before it is built",
+   "link": "https://msalah3003-blip.github.io/oneworld-explained/robot-simulation.html",
+   "platform": "github-pages",
+   "published_at": "2026-12-11T21:10:00+02:00"
+  },
+  {
    "id": "nasdaq100-ai-inclusion",
    "title": "An AI company joins the Nasdaq-100: what changes on 21 December",
    "link": "https://msalah3003-blip.github.io/oneworld-explained/nasdaq100-ai-inclusion.html",
