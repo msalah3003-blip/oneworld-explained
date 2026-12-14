@@ -9,9 +9,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Why a robot is tested in a computer before it is built — One World Explained</title>
-<meta name="description" content="AMD bought Robotec.ai on 7 December 2026 to put simulation inside its chip business. The useful question is not the price but what simulation actually proves. · One World Explained">
+<meta name="description" content="Robot simulation and virtual commissioning test the real control code against a virtual cell before the equipment exists. Digital twins keep the model fed with live data.">
 <meta property="og:title" content="Why a robot is tested in a computer before it is built — One World Explained">
-<meta property="og:description" content="AMD bought Robotec.ai on 7 December 2026 to put simulation inside its chip business. The useful question is not the price but what simulation actually proves.">
+<meta property="og:description" content="Robot simulation and virtual commissioning test the real control code against a virtual cell before the equipment exists. Digital twins keep the model fed with live data.">
 <meta property="og:image" content="https://msalah3003-blip.github.io/oneworld-explained/3-why-sky-is-blue-card.png">
 <meta property="og:type" content="article">
 <link rel="icon" type="image/png" sizes="32x32" href="https://msalah3003-blip.github.io/oneworld-explained/brand/6-logo-icon-32-a0525ce8.png">
@@ -19,8 +19,8 @@
 <link rel="icon" type="image/png" sizes="1024x1024" href="https://msalah3003-blip.github.io/oneworld-explained/brand/7-logo-icon-1024-c305c80e.png">
 <link rel="stylesheet" href="https://msalah3003-blip.github.io/oneworld-explained/style.css">
 <link rel="canonical" href="https://msalah3003-blip.github.io/oneworld-explained/robot-simulation.html">
-<link rel="alternate" hreflang="en" href="https://msalah3003-blip.github.io/oneworld-explained/robot-simulation.html">
-<link rel="alternate" hreflang="x-default" href="https://msalah3003-blip.github.io/oneworld-explained/robot-simulation.html">
+<link rel="alternate" hreflang="ar" href="https://msalah3003-blip.github.io/oneworld-explained/why-sky-is-blue.html">
+<link rel="alternate" hreflang="x-default" href="https://msalah3003-blip.github.io/oneworld-explained/nikkei-one-chip-sector.html">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3196295792867801" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -29,43 +29,60 @@
 <nav><a class="brand" href="https://msalah3003-blip.github.io/oneworld-explained/"><img src="https://msalah3003-blip.github.io/oneworld-explained/brand/7-logo-icon-1024-c305c80e.png" width="40" height="40" alt="" style="width:40px;height:40px;border-radius:10px;vertical-align:middle;margin-inline-end:10px">One World</a><a href="https://msalah3003-blip.github.io/">All channels</a></nav>
 <main>
 <h1>Why a robot is tested in a computer before it is built</h1>
-<p class="lead">On 7 December 2026 AMD announced it had acquired Robotec.ai, a company that builds end-to-end robotics simulation. AMD did not disclose the price. The acquisition is small next to the chip deals of the last two years, but it points at a question that decides how robots get built: how do you test a machine before you pay to build it?</p>
+<p>A production cell with six industrial robots is expensive, slow to install and dangerous to debug while it is running. That is why a large share of the work on a new robot cell now happens in software, before any steel is bolted to the floor.</p>
 
-<h2>What simulation is for</h2>
-<p>AMD's release states the case plainly: as AI moves into the physical world, reliable robots need extensive testing across complex and unpredictable environments, and simulation lets developers evaluate operating conditions, identify potential failures and refine systems before deployment.</p>
-<p>That is the whole argument in one sentence. A robot tested in a warehouse is tested once, under the conditions of that day. A robot tested in a simulator is tested a thousand times, including in conditions you would never stage on purpose.</p>
+<h3>What robot simulation is</h3>
+<p>The definition from <a href="https://www.mathworks.com/discovery/robot-simulation.html">MathWorks' introduction to robot simulation</a> is plain: simulation lets engineers and researchers create virtual models of robots and their environments, and use them to test and validate designs before anything is built. The model includes the robot's geometry, its joints and limits, the fixtures around it, and the parts it has to handle.</p>
 
-<h2>The engineering trade-off AMD named</h2>
-<p>In the same release, Salil Raje, senior vice president and general manager of AMD's Adaptive and Embedded Computing Group, described the decision that simulation is meant to answer: some processing has to happen close to a sensor or a motor, while other decisions require the robot to combine inputs from several parts of the system, and how that work is divided changes how fast the robot responds and how much power it uses.</p>
-<p>Every real robot carries that question. Compute on the device or on a server? Each choice costs speed or power, and the cheapest way to compare them is to run both in simulation before a single board is manufactured.</p>
+<p>The value is not the picture on the screen. It is that a virtual cell can be run thousands of times, at whatever speed the computer allows, without breaking a tool or injuring anyone.</p>
 
-<h2>Why a chip company buys a simulator</h2>
-<p>The tool a developer learns on tends to follow them. A simulator that runs well on one vendor's hardware becomes part of how a team chooses hardware years later. That is why the fight now runs across three layers: the chips that run the models, the software used to train them, and the tools used to test everything before production.</p>
-<p>The third layer is the least visible and arguably the most durable. It does not sell to consumers, and it does not appear in benchmark charts, but it decides what engineers spend their days inside.</p>
+<h3>Virtual commissioning, which is the industrial version</h3>
+<p><a href="https://www.siemens.com/en-us/technology/robotics-virtual-commissioning/">Siemens describes virtual commissioning</a> as using a digital twin in which all the relevant devices, equipment and structures are brought into one 3D interactive representation. The control code is then run against that model instead of against the real cell.</p>
 
-<h2>What the announcement does not say</h2>
-<p>No price. No timeline for folding Robotec.ai's tools into AMD products. No statement on whether the tools will keep working on competitors' hardware or on open simulation platforms as they do today.</p>
-<p>Those three gaps matter more than the headline. If the tools stay open and portable, the deal is a technical addition. If they narrow to AMD hardware, it is a change in how a slice of robotics development gets done.</p>
+<p>This is the part that changes the economics. The robot program, the PLC logic and the safety interlocks can all be tested together before the equipment exists, and the errors that would otherwise be found during a two-week installation are found in an office.</p>
 
-<h2>How to read robotics claims from now on</h2>
-<p>The useful question about any new robot is not whether it looks human. It is where it was tested and how many times. A system trained across a wide simulation and a limited set of real runs knows the situations it rehearsed and nothing else. That distinction separates a demo from a product.</p>
-<p>For readers following the sector, the number to watch is not the purchase price. It is how many scenarios a team can run safely before shipping, and whether the tooling that makes that possible stays open.</p>
+<p>The engineering thesis from <a href="https://publications.lib.chalmers.se/records/fulltext/241210/241210.pdf">Chalmers University of Technology on emulating a production cell</a> states the motivation directly: as industry demands faster and more secure ramp-up of new production systems, the need to verify and detect errors in the system before it is built becomes more pressing. The thesis builds a virtual commissioning model in a concurrent environment, which is the academic version of the same industrial practice.</p>
 
-<h2>What a simulator actually contains</h2>
-<p>Three parts do the work. The first is a digital twin: a virtual copy of the place or the machine, with dimensions, distances and physical behaviour. The second is physics: gravity, friction and collision are computed rather than assumed, so the robot does not learn to move in a world that does not exist.</p>
-<p>The third is a closed loop. Rather than stepping through a script, the real controller is wired to the simulator, the simulator feeds it synthetic sensor data, and the output goes back to the controller the way a real sensor would send it. That loop is what separates a test from a slideshow.</p>
+<h3>Why a model is not just a drawing</h3>
+<p>A simulation that is only geometry will tell you whether the robot reaches the part. A simulation that includes physics will tell you whether the part slips, whether the gripper crushes it, and whether the cycle time is achievable. That is the difference between a 3D illustration and a test.</p>
 
-<h2>Where simulation lies</h2>
-<p>A simulator is only as honest as the physics and sensors modelled inside it. If it assumes a flat floor or constant lighting, the robot learns a world nobody lives in. The gap between a good simulator and a weak one is not visual fidelity; it is the number of conditions it can represent without misleading the developer.</p>
-<p>This is also why simulation does not replace real testing. It reduces the number of expensive real trials and reorders them: the simulator catches the obvious failures cheaply, and the field confirms the rest. A team that ships on simulation alone is guessing with extra steps.</p>
+<p>The <a href="https://en.wikipedia.org/wiki/Digital_twin">Wikipedia article on digital twins</a> draws a useful line here: a digital twin is distinguished from an ordinary simulation in that it continuously uses real data from its physical counterpart to keep itself current. By that strict definition, a one-off model built before the cell exists is a simulation, and the same model fed with sensor data after the cell is running becomes a digital twin.</p>
 
-<h2>The cost of skipping it</h2>
-<p>Physical testing has three costs that do not shrink: time, hardware and risk. A test rig runs one scenario at a time, a prototype costs money each time it breaks, and some failure modes are too dangerous to stage on purpose. Simulation attacks all three at once, which is why it moved from a research tool to a line item in chip companies' acquisition strategies.</p>
-<p>The same logic explains why the tools layer attracts buyers now rather than in five years. Whoever owns the testing environment sees which architectures developers are choosing long before those choices show up in sales.</p>
+<p><a href="https://www.nist.gov/publications/digital-twins-robot-systems-manufacturing">NIST's 2024 publication on digital twins for robot systems in manufacturing</a>, by Ali Malik, Guodong Shao and Jane Tarakhovsky, works through that second stage: what it takes to keep a robot model in step with the machine it represents, and what the model is good for once it is.</p>
 
-<h2>What to watch next</h2>
-<p>Two signals will settle the meaning of this deal. First, whether Robotec.ai's tools remain usable on hardware AMD does not sell. Second, whether AMD publishes simulation benchmarks that let an outside team compare its chips against alternatives on identical scenarios. Openness on both would suggest a platform play; silence on both would suggest a lock-in play.</p>
-<p class="src">Source: <a href="https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/" rel="noopener">AMD Newsroom — AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation</a>, published 7 December 2026 · read 11 December 2026.</p>
+<h3>The testbed, not the brochure</h3>
+<p>NIST also runs a <a href="https://www.nist.gov/laboratories/tools-instruments/manufacturing-robotics-testbed">manufacturing robotics testbed</a>, which is the public-agency version of the same idea: a physical cell instrumented so that measurements can be compared against models. Standards work needs that comparison, because a simulation is only useful if its predictions match reality within a known tolerance.</p>
+
+<h3>What a usable model has to contain</h3>
+<p>Four layers decide whether a simulated cell is worth anything. Geometry is the first: the real dimensions of the robot, the gripper, the fixtures and the part. Kinematics is the second: how the joints move and where they stop. Dynamics is the third: masses, inertias and the forces the drives can deliver. The fourth is the process model, which is the part people underestimate, because it includes how the part behaves when it is picked up rather than how it looks.</p>
+
+<p>Get the first two right and the model will catch collisions, reach errors and impossible tool angles, which is most of what goes wrong in a new cell. Get the last two right and the model can also predict cycle time and gripper loads.</p>
+
+<h3>Cycle time is the number the cell is judged on</h3>
+<p>A cell that works but is too slow is a failed project, and cycle time is where simulation earns its place in the business case. The model can be run with different robot placements, different tool paths and different part sequencing before anything is ordered, and the difference between a good layout and a mediocre one is often tens of percent of throughput.</p>
+
+<p>That is also the limit of the claim. A simulated cycle time is an estimate built on assumed accelerations and assumed gripper behaviour, and it is only as good as those assumptions. The honest phrasing in an engineering review is that the model predicts the cell will make the rate, not that it will.</p>
+
+<h3>Why the errors are cheaper in software</h3>
+<p>The cost of a design error is not constant; it grows with how late it is found. An error caught in a model costs a conversation. The same error caught during installation costs a day of contractors, a re-machined fixture and a revised schedule. Caught after start of production, it can cost a recall or an injury.</p>
+
+<p>That gradient is the whole argument for virtual commissioning, and it is why the practice spread from automotive assembly, where cells are large and changeovers are expensive, to smaller manufacturers.</p>
+
+<h3>The safety layer</h3>
+<p>Safety logic is part of the control code, and it can be tested in the model like any other logic: does the cell stop when the light curtain is broken, does the door interlock prevent a restart, does the robot retreat to a safe position on a fault. Testing those sequences on real equipment means deliberately creating the fault, which is exactly what nobody wants to do on a live line.</p>
+
+<h3>The arithmetic of testing in software</h3>
+<p>Take an illustrative case, and treat the numbers as an example rather than a measurement. If one physical test cycle takes 2 hours including setup and a simulated cycle takes 4 minutes, then 30 cycles cost 60 hours on the floor and 2 hours in the model: 60 hours ÷ 2 hours = 30, which is our own division of those two example figures. The ratio is the argument for simulation, and the reason it is an example is that the real ratio depends entirely on how faithful the model is.</p>
+
+<h3>Where simulation fails</h3>
+<p>A model is a set of assumptions, and every assumption is a place where the model and the cell can disagree. Contact physics is the classic weak point: how a rubber gripper deforms, how a part settles in a fixture, how much a cable snags. Sensor noise, timing jitter and the behaviour of people in the cell are others.</p>
+
+<p>The honest use of simulation is therefore to remove the errors it can see, and to plan the physical tests for the ones it cannot. A team that treats the model as the truth will discover the difference on the first day of installation.</p>
+
+<h3>The summary</h3>
+<p>Robot simulation builds a virtual model of a robot and its workspace so that programs and control logic can be tested before the equipment exists. Virtual commissioning runs the real control code against that model, which is where most of the savings come from. Digital twins extend the idea by keeping the model fed with live data, which is the subject of NIST's current work. The model cannot replace the cell, and it can remove most of the mistakes that would otherwise be made in it.</p>
+
+<p>More from the channel: <a href="https://msalah3003-blip.github.io/oneworld-explained/roman-first-images.html">the first images from the Roman telescope</a>, <a href="https://msalah3003-blip.github.io/oneworld-explained/uk-social-media-ban-2027-v2.html">Britain's under-16 social media ban</a>, and the rest on the <a href="https://msalah3003-blip.github.io/oneworld-explained/">one world home page</a>.</p>
 </main>
 <div id="ow-network" style="max-width:1000px;margin:36px auto 18px;padding:20px 18px 0;border-top:1px solid rgba(128,128,128,.32);text-align:center;font-size:15px;line-height:1.9;direction:rtl">
 <div style="font-weight:700;font-size:17px">عالم واحد</div>
