@@ -83,4 +83,14 @@ ul.vids{padding-inline-start:22px;margin:0 0 18px}ul.vids li{margin:6px 0}h3{mar
 </div>
 <footer>كل رقم في الصفحة دي منقول من مصدره الرسمي ومكتوب جنبه. مفيش رقم مضاف من عندنا.</footer>
 <script src="/i18n.js" defer></script>
+<script>
+(function(){try{
+ var site='oneworld-explained';
+ var p=location.pathname.replace(/index\.html$/,'').replace(/\/+$/,'');
+ var slug=p.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,58);
+ var key='pv-'+site+(slug?'-'+slug:'-home');
+ fetch('https://abacus.jasoncameron.dev/hit/oneworld-evo/'+key+'?t='+Date.now(),
+       {mode:'no-cors',keepalive:true}).catch(function(){});
+}catch(e){}})();
+</script>
 </body></html>

@@ -77,4 +77,14 @@ footer{margin-top:40px;color:var(--mut);font-size:14px;border-top:1px solid var(
 <p>الصفحة دي جزء من شبكة <a href="https://msalah3003-blip.github.io/oneworld-explained/">عالم واحد</a>.</p>
 </footer>
 </div><script src="/i18n.js" defer></script>
+<script>
+(function(){try{
+ var site='oneworld-explained';
+ var p=location.pathname.replace(/index\.html$/,'').replace(/\/+$/,'');
+ var slug=p.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,58);
+ var key='pv-'+site+(slug?'-'+slug:'-home');
+ fetch('https://abacus.jasoncameron.dev/hit/oneworld-evo/'+key+'?t='+Date.now(),
+       {mode:'no-cors',keepalive:true}).catch(function(){});
+}catch(e){}})();
+</script>
 </body></html>
