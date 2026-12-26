@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>كيف يعمل الإنترنت؟ من الكابل لحد الصفحة اللي بتفتح</title>
+<meta name="description" content="بتكتب رابط، وبعد أجزاء من الثانية الصفحة بتفتح. الحكاية: IP وDNS وسيرفر. الخطوات الخمس اللي بتحصل بينك وبين الصفحة."/>
+<meta name="robots" content="index,follow,max-image-preview:large"/>
+<link rel="canonical" href="https://msalah3003-blip.github.io/oneworld-explained/how-the-internet-works.html"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="كيف يعمل الإنترنت؟ من الكابل لحد الصفحة اللي بتفتح"/>
+<meta property="og:description" content="بتكتب رابط، وبعد أجزاء من الثانية الصفحة بتفتح. الحكاية: IP وDNS وسيرفر. الخطوات الخمس اللي بتحصل بينك وبين الصفحة."/>
+<meta property="og:url" content="https://msalah3003-blip.github.io/oneworld-explained/how-the-internet-works.html"/>
+<meta property="og:locale" content="ar_EG"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"كيف يعمل الإنترنت؟ من الكابل لحد الصفحة اللي بتفتح","description":"بتكتب رابط، وبعد أجزاء من الثانية الصفحة بتفتح. الحكاية: IP وDNS وسيرفر. الخطوات الخمس اللي بتحصل بينك وبين الصفحة.","inLanguage":"ar","url":"https://msalah3003-blip.github.io/oneworld-explained/how-the-internet-works.html","author":{"@type":"Person","name":"محمد صلاح"},"publisher":{"@type":"Organization","name":"اكتشف العالم"},"datePublished":"2026-12-26","dateModified":"2026-12-26"}</script>
+<style>
+:root{--bg:#f8f5ee;--ink:#1b1b1b;--mut:#6b6b6b;--line:#e2dccd;--acc:#0f6b4f}
+@media(prefers-color-scheme:dark){:root{--bg:#14140f;--ink:#f2efe6;--mut:#a9a49a;--line:#2e2c25;--acc:#5fd0a4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "Segoe UI",Tahoma,system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 60px}
+header.top{border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:26px}
+.brand{font-size:26px;font-weight:800;margin:0 0 6px}
+.tag{color:var(--mut);margin:0;font-size:15px}
+h1{font-size:30px;line-height:1.4;margin:22px 0 10px}
+.lede{font-size:18px;margin:0 0 26px}
+h2{font-size:22px;margin:34px 0 12px;border-top:1px solid var(--line);padding-top:22px}
+p{margin:0 0 16px}
+.num{background:rgba(15,107,79,.10);padding:2px 6px;border-radius:6px;font-weight:700}
+figure{margin:24px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid{position:relative;width:100%;padding-top:56.25%}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+figcaption{background:var(--bg);color:var(--mut);font-size:15px;padding:10px 14px;border-top:1px solid var(--line)}
+a{color:var(--acc);text-underline-offset:3px}
+ul.srcs{padding-inline-start:20px;font-size:15px}
+footer{margin-top:40px;color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-top:18px}
+.ch{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px;margin:30px 0 10px}
+.ch p{margin:0 0 6px}
+</style>
+<style>.more{padding-inline-start:20px;font-size:15px}.more li{margin:6px 0}</style>
+<meta property="og:image" content="https://msalah3003-blip.github.io/oneworld-explained/og-default.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="كيف يعمل الإنترنت؟ من الكابل لحد الصفحة اللي بتفتح"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="كيف يعمل الإنترنت؟ من الكابل لحد الصفحة اللي بتفتح"/>
+<meta name="twitter:description" content="بتكتب رابط، وبعد أجزاء من الثانية الصفحة بتفتح. الحكاية: IP وDNS وسيرفر. الخطوات الخمس اللي بتحصل بينك وبين الصفحة."/>
+<meta name="twitter:image" content="https://msalah3003-blip.github.io/oneworld-explained/og-default.png"/>
+</head>
+<body><div class="wrap">
+<header class="top"><p class="brand">عالم واحد · ONE WORLD</p><p class="tag">قناة اكتشف العالم، والشرح كامل، وكل رقم بمصدره</p></header>
+
+<h1>كيف يعمل الإنترنت؟</h1>
+<p class="lede">بتكتب رابط وبتدوس، وبعد أجزاء من الثانية الصفحة بتبان. بين الاتنين ده فيه أربع حاجات على الأقل: اسم بيتحول لرقم، ورقم بيدل على جهاز، وطلب بيسافر، وسيرفر بيرد. تعال نشوفهم بالترتيب.</p>
+<div class="cta-sub" style="margin:20px 0;padding:16px 18px;border:1px solid #b98f2e;border-radius:14px;background:#fbf7ec">
+<p style="margin:0 0 12px;font-weight:600">لو الموضوع ده بيفيدك، القناة فيها شرح مسموع لنفس الأسئلة.</p>
+<a href="https://msalah3003-blip.github.io/go/sub/theworldexplainedar/" target="_blank" rel="noopener" style="display:inline-block;padding:11px 20px;background:#b98f2e;color:#fff;border-radius:9px;text-decoration:none;font-weight:600">اشترك في اكتشف العالم</a>
+</div>
+
+<h2>الأساس: كل جهاز ليه رقم</h2>
+<p>الأجهزة اللي على الإنترنت بتلاقي بعضها بأرقام، مش بأسماء. الرقم ده اسمه <strong>عنوان IP</strong>، وكل جهاز متصل ليه عنوان بيميزه.</p>
+<p>فيه نوعين: IPv4 زي <span class="num">192.168.1.1</span>، وIPv6 وده أطول وبيرموز أبجدي رقمي زي <span class="num">2400:cb00:2048:1::c629:d7a2</span>.</p>
+<p>والإنسان مش هيحفظ أرقام زي دي لكل موقع، وهنا ييجي دور الأسماء.</p>
+
+<h2>DNS: دفتر التليفونات</h2>
+<p><strong>نظام أسماء الدومينات</strong> (DNS) بيترجم الاسم اللي انت كتبته لرقم IP. من غير الترجمه دي، المتصفح مش عارف يروح فين.</p>
+<p>وعشان النظام ده يشتغل على مستوى العالم، لازم يكون فيه جهة تنسّق المعرّفات الفريدة دي. <strong>ICANN</strong> (اتأسست ١٩٩٨) هي الجهة اللي بتعمل التنسيق ده، وبتقول عن نفسها صريح إنها مش بتتحكم في المحتوى ولا بتوقف السبام ولا بتقرر مين يدخل الإنترنت.</p>
+<p>وميزة النظام ده إن اسم الموقع مش مربوط بجهاز واحد للأبد: ممكن تغيّر الـIP ورا الاسم، والتغيير بيعم على الإنترنت كله في حدود ٤٨ ساعة.</p>
+
+<h2>اللي بيحصل لما تكتب رابط</h2>
+<ol>
+<li><strong>المتصفح</strong> بيسأل: أنا عارف الرقم ده من قبل؟ لو موجود في الكاش، بيستخدمه على طول.</li>
+<li>لو مش موجود، الطلب بيروح لـ<strong>مُحلّل DNS</strong> (recursor) — سيرفر متخصص بياخد الأسئلة من الأجهزة ويدوّر على الإجابة.</li>
+<li>المحلّل بيسأل <strong>سيرفر الجذر</strong> (root)، وهو أول خطوة في الترجمة، وبيوجّهه لمكان أخص.</li>
+<li>بعدها بيسأل سيرفر النطاق الأعلى (زي .com أو .org)، وبعدين السيرفر المسؤول عن الدومين نفسه، اللي عنده الإجابة النهائية.</li>
+<li>المحلّل بيرجّع الرقم للمتصفح، والمتصفح بيبعت الطلب للسيرفر صاحب الموقع، والسيرفر بيرد بالصفحة.</li>
+</ol>
+<p>كل ده بيحصل في العادة في أقل من جزء من الثانية، وانت مش شايفه.</p>
+
+<h2>السيرفر: الجهاز اللي بيرد</h2>
+<p>السيرفر مش سحر: هو جهاز (أو خدمة على جهاز) شغال طول الوقت، مستني طلبات، وبيرد بملفات. الموقع اللي انت بتقراه دلوقتي مثلاً ملفات HTML محفوظة على خدمة استضافة، وأي حد بيفتح الرابط بياخد نسخة منها.</p>
+<p>ولو السيرفر وقع، الاسم لسه موجود والرقم لسه معروف، بس مفيش حد يرد — وده الفرق بين «الموقع مش موجود» و«الإنترنت وقع».</p>
+
+<h2>اللي الناس بتخلط فيه</h2>
+<ul>
+<li><strong>«الإنترنت» مش «الويب»:</strong> الإنترنت هو الشبكة والأرقام والبروتوكولات، والويب خدمة واحدة شغالة عليه (صفحات وروابط).</li>
+<li><strong>Wi‑Fi مش إنترنت:</strong> الواي فاي طريقة توصيلك بالراوتر، والراوتر هو اللي بيوصلك بالشبكة الكبيرة.</li>
+<li><strong>مسح الكاش مش بيصلّح كل حاجة:</strong> لو المشكلة في السيرفر، الكاش مش هيفرق.</li>
+</ul>
+
+<h2>الخلاصة في تلات سطور</h2>
+<p>الأجهزة بتتكلم بأرقام (IP)، والأسماء بتتحول لأرقام عن طريق DNS. والطلب بيمشي: متصفح ← محلّل ← جذر ← نطاق ← سيرفر الموقع. واللي بيحدد إن ده يشتغل عالميًا جهة بتنسّق المعرّفات، مش جهة بتتحكم في المحتوى.</p>
+<p><strong>سؤال:</strong> لو الاسم ممكن يتنقل لجهاز تاني في ٤٨ ساعة، إيه اللي بيضمن إن حد ما يخطفش اسم موقع؟</p>
+
+<h2>المصادر</h2>
+<ul class="srcs">
+<li><a href="https://www.cloudflare.com/learning/dns/what-is-dns/" rel="noopener nofollow" target="_blank">Cloudflare Learning: What is DNS?</a> (ترجمة الأسماء لعناوين IP؛ خطوات الترجمة: الكاش، المحلّل، الجذر، النطاق، السيرفر المسؤول؛ أمثلة IPv4 وIPv6)</li>
+<li><a href="https://www.icann.org/resources/pages/what-2012-02-25-en" rel="noopener nofollow" target="_blank">ICANN: What Does ICANN Do?</a> (تنسيق المعرّفات الفريدة؛ ١٩٩٨؛ إنها مش بتتحكم في المحتوى؛ تغيير الربط بين الاسم والرقم في حدود ٤٨ ساعة)</li>
+<li><a href="https://en.wikipedia.org/wiki/Domain_Name_System" rel="noopener nofollow" target="_blank">Wikipedia: Domain Name System</a> (بنية النظام وطبقاته)</li>
+</ul>
+
+<footer>
+<p>القناة على يوتيوب: <a href="https://msalah3003-blip.github.io/go/sub/theworldexplainedar/" rel="noopener">اشترك في اكتشف العالم</a></p>
+<p>آخر تحقق من المصادر: ٢٦ ديسمبر ٢٠٢٦.</p>
+<p>كل رقم في الصفحة دي مكتوب جنبه مصدره. مفيش رقم مضاف من عندنا.</p>
+<p>الصفحة دي جزء من <a href="./">اكتشف العالم</a>.</p>
+<div class="share-row" style="margin:20px 0 6px;padding-top:14px;border-top:1px solid #e2dccd;font-size:15px;line-height:2"><span style="color:#6b6b6b">شارك المقال:</span> <a href="https://wa.me/?text=%D9%83%D9%8A%D9%81%20%D9%8A%D8%B9%D9%85%D9%84%20%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA%D8%9F%20https%3A//msalah3003-blip.github.io/oneworld-explained/how-the-internet-works.html" target="_blank" rel="noopener" style="margin:0 10px">واتساب</a><a href="https://t.me/share/url?url=https%3A//msalah3003-blip.github.io/oneworld-explained/how-the-internet-works.html&amp;text=%D9%83%D9%8A%D9%81%20%D9%8A%D8%B9%D9%85%D9%84%20%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA%D8%9F" target="_blank" rel="noopener" style="margin:0 10px">تليجرام</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A//msalah3003-blip.github.io/oneworld-explained/how-the-internet-works.html" target="_blank" rel="noopener" style="margin:0 10px">فيسبوك</a></div>
+</div><script src="/i18n.js" defer></script>
+<script>
+(function(){try{
+ var site='oneworld-explained';
+ var p=location.pathname.replace(/index\.html$/,'').replace(/\/+$/,'');
+ var slug=p.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,58);
+ var key='pv-'+site+(slug?'-'+slug:'-home');
+ fetch('https://abacus.jasoncameron.dev/hit/oneworld-evo/'+key+'?t='+Date.now(),
+       {mode:'no-cors',keepalive:true}).catch(function(){});
+}catch(e){}})();
+</script>
+<script data-goatcounter="https://alasrkol-daqiqa.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<div class="ad-slot a" data-ad-slot="a" style="margin:18px 0;text-align:center;overflow:hidden;min-height:90px"><script>atOptions = { 'key' : '8ea432186d9eb9fa57b73ae557cb0fe2', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {} };</script><script data-cfasync="false" src="https://bauval.org/22/8ea432186d9eb9fa57b73ae557cb0fe2"></script></div><div class="ad-slot b" data-ad-slot="b" style="margin:18px 0;text-align:center;overflow:hidden;min-height:250px"><script>atOptions = { 'key' : '8447dd9fe112fc63f9d6cfebd56a6566', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };</script><script data-cfasync="false" src="https://bauval.org/22/8447dd9fe112fc63f9d6cfebd56a6566"></script></div><div class="ad-slot a" data-ad-slot="a" style="margin:18px 0;text-align:center;overflow:hidden;min-height:90px"><script>atOptions = { 'key' : '8ea432186d9eb9fa57b73ae557cb0fe2', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {} };</script><script data-cfasync="false" src="https://bauval.org/22/8ea432186d9eb9fa57b73ae557cb0fe2"></script></div><script>(function(s){s.dataset.zone='12515460',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script><script>(function(s){s.dataset.zone='12515464',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script><script>(function(s){s.dataset.zone='12515465',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script><script>(function(s){s.dataset.zone='12515466',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script></body></html>
