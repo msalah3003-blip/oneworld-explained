@@ -1,0 +1,336 @@
+{
+ "blog": "lisan-exams",
+ "base": "https://msalah3003-blip.github.io/oneworld-explained/img/lisan-exams/",
+ "count": 47,
+ "images": {
+  "task-1-academic": {
+   "file": "task-1-academic.png",
+   "alt": "سلم من ثلاث خطوات لمهمة Task 1 Academic: وصف المعلومات، ثم تلخيصها، ثم شرحها بكلماتك، مش كتابة عن الرسم",
+   "post": "https://lisan-exams.blogspot.com/2026/12/task-1-academic.html",
+   "title": "Task 1 Academic: إزاي توصف رسم بياني من غير ما تحفظ جُمل",
+   "archetype": "ladder"
+  },
+  "writing-task-2": {
+   "file": "writing-task-2.png",
+   "alt": "بطاقة رقم: ٥ أنواع أسئلة في Writing Task 2، وكل نوع بيجاوب بطريقة مختلفة، والتصحيح على الرد على السؤال مش على جمال الأسلوب",
+   "post": "https://lisan-exams.blogspot.com/2026/12/writing-task-2.html",
+   "title": "Writing Task 2: خمس أنواع أسئلة وكل نوع بيتجاوب إزاي",
+   "archetype": "stat"
+  },
+  "202612-blog-post-80": {
+   "file": "202612-blog-post-80.png",
+   "alt": "مقارنة بين مقياس التوفل الجديد من ١ لـ٦ سنة ٢٠٢٦، والتقدير المكافئ بالمقياس القديم من ٠ لـ١٢٠ اللي بيتقرا في نفس التقرير",
+   "post": "https://lisan-exams.blogspot.com/2026/12/blog-post_80.html",
+   "title": "التوفل لجامعات أمريكا: كام درجة فعلًا في ٢٠٢٦",
+   "archetype": "compare"
+  },
+  "202612-blog-post-665": {
+   "file": "202612-blog-post-665.png",
+   "alt": "مقارنة بين السؤال الشائع عن درجة آيلتس واحدة لمصر، والحقيقة إن كل جامعة وكل كلية وكل برنامج بيحدد رقمه، وبعضهم بيقبل بدايل",
+   "post": "https://lisan-exams.blogspot.com/2026/12/blog-post_665.html",
+   "title": "الآيلتس المطلوب لجامعات مصر: الأرقام الحقيقية",
+   "archetype": "compare"
+  },
+  "202612-clb": {
+   "file": "202612-clb.png",
+   "alt": "سلم من ثلاث حقائق بيتوقف عليها ملف الهجرة لكندا: بتقبل General Training بس، وبتحسب الدرجة بمقياس CLB مش بالباند، ومش بتقبل One Skill Retake في Express Entry",
+   "post": "https://lisan-exams.blogspot.com/2026/12/clb.html",
+   "title": "درجة الآيلتس للهجرة لكندا: جدول CLB بالنقاط",
+   "archetype": "ladder"
+  },
+  "202612-blog-post-496": {
+   "file": "202612-blog-post-496.png",
+   "alt": "بطاقة رقم: سنتان صلاحية درجة الآيلتس، وبعدها السؤال مش «الدرجة كام» بل «مين بيقبل درجة أقدم»",
+   "post": "https://lisan-exams.blogspot.com/2026/12/blog-post_496.html",
+   "title": "صلاحية درجة الآيلتس: سنتين، بس مين بيقبل أقدم؟",
+   "archetype": "stat"
+  },
+  "ukvi": {
+   "file": "ukvi.png",
+   "alt": "مقارنة بين آيلتس UKVI والامتحان العادي: درجة ٦٫٥ في UKVI هي نفس ٦٫٥ في العادي، والفرق في الاستخدام والتكلفة مش في الدرجة",
+   "post": "https://lisan-exams.blogspot.com/2026/12/ukvi.html",
+   "title": "آيلتس UKVI: إمتى تحتاجه فعلًا وإمتى تدفع زيادة على الفاضي",
+   "archetype": "compare"
+  },
+  "academic-general-training": {
+   "file": "academic-general-training.png",
+   "alt": "مقارنة بين نوعي آيلتس: الاستماع والمحادثة نفس الامتحان بالظبط في النوعين، والفرق في القراءة والكتابة بس، والغلطة في النوع بتكلف امتحان كامل",
+   "post": "https://lisan-exams.blogspot.com/2026/12/academic-general-training.html",
+   "title": "آيلتس Academic ولا General Training؟ الغلطة اللي بتكلفك ١٠ آلاف",
+   "archetype": "compare"
+  },
+  "202612-nmc": {
+   "file": "202612-nmc.png",
+   "alt": "شبكة أرقام لشرط الآيلتس في تسجيل التمريض ببريطانيا: ٧ في القراءة والاستماع والمحادثة، و٦٫٥ في الكتابة، ومن نوع Academic بس",
+   "post": "https://lisan-exams.blogspot.com/2026/12/nmc.html",
+   "title": "آيلتس التمريض: الدرجة اللي NMC بتقبلها فعلًا",
+   "archetype": "grid"
+  },
+  "202612-eor": {
+   "file": "202612-eor.png",
+   "alt": "بطاقة رقم: ٦ أسابيع مدة مراجعة إعادة التصحيح EOR، وهي مراجعة رسمية لورقتك إنت، بفلوس، ومش مضمونة",
+   "post": "https://lisan-exams.blogspot.com/2026/12/eor.html",
+   "title": "إعادة التصحيح (EOR): إمتى تستاهل فلوسها وإمتى لأ",
+   "archetype": "stat"
+  },
+  "one-skill-retake": {
+   "file": "one-skill-retake.png",
+   "alt": "بطاقة رقم: ٦٠ يومًا من يوم الامتحان الأصلي هي الشرط الزمني لإعادة مهارة واحدة في One Skill Retake بدل الامتحان كله",
+   "post": "https://lisan-exams.blogspot.com/2026/12/one-skill-retake.html",
+   "title": "One Skill Retake: تعيد مهارة واحدة ولا الامتحان كله؟",
+   "archetype": "stat"
+  },
+  "202612-blog-post-27": {
+   "file": "202612-blog-post-27.png",
+   "alt": "شبكة أرقام لقسم الاستماع في الآيلتس حسب مواد British Council الرسمية: أربعة أجزاء، وأربعون سؤالًا، والتدريب ممكن لوحدك من غير كورس ولا شريك",
+   "post": "https://lisan-exams.blogspot.com/2026/12/blog-post_27.html",
+   "title": "الاستماع: إزاي تتدرب لوحدك من غير كورس ولا شريك",
+   "archetype": "grid"
+  },
+  "202612-blog-post-181": {
+   "file": "202612-blog-post-181.png",
+   "alt": "حساب تقريب درجة الآيلتس: الدرجة النهائية هي متوسط المهارات الأربعة مقرّب لأقرب نص درجة، فمتوسط ٦٫٢٥ بيقرّب لفوق لـ٦٫٥، ومتوسط ٦٫٧٥ بيقرّب لـ٧",
+   "post": "https://lisan-exams.blogspot.com/2026/12/blog-post_181.html",
+   "title": "إزاي بتتحسب درجة الآيلتس النهائية: قاعدة التقريب بالأمثلة",
+   "archetype": "worked"
+  },
+  "202612-blog-post-532": {
+   "file": "202612-blog-post-532.png",
+   "alt": "مقارنة بين التدريب على محادثة الآيلتس بالتسجيل الصوتي لنفسك، والتدريب مع مدرّب أو شريك، والسؤال المأخوذ من Part 2 زي وصف شخص أو مكان أو موقف",
+   "post": "https://lisan-exams.blogspot.com/2026/12/blog-post_532.html",
+   "title": "إزاي تتدرب على محادثة الآيلتس من غير شريك",
+   "archetype": "compare"
+  },
+  "202612-7": {
+   "file": "202612-7.png",
+   "alt": "بطاقة رقم: ٧ أيام خطة الأسبوع الأخير قبل الآيلتس، وأول يوم فيها اختبار كامل تحت وقت ومن غير أي مقاطعة",
+   "post": "https://lisan-exams.blogspot.com/2026/12/7.html",
+   "title": "الأسبوع الأخير قبل الآيلتس: خطة 7 أيام بالتفصيل",
+   "archetype": "stat"
+  },
+  "202612-blog-post-624": {
+   "file": "202612-blog-post-624.png",
+   "alt": "مقارنة بين آيلتس على الحاسوب وآيلتس على الورق: نفس مقياس الدرجة من ٠ لـ٩ بنصف درجة، ونفس صلاحية النتيجة سنتين",
+   "post": "https://lisan-exams.blogspot.com/2026/12/blog-post_624.html",
+   "title": "آيلتس على الحاسوب ولا على الورق؟ الفرق الحقيقي قبل ما تحجز",
+   "archetype": "compare"
+  },
+  "202612-blog-post-19": {
+   "file": "202612-blog-post-19.png",
+   "alt": "شبكة أرقام لقراءة نتيجة الآيلتس: أربع درجات لكل مهارة من ٠ لـ٩، والـ Overall هو متوسطهم، وبيتقرّب لأقرب نص درجة",
+   "post": "https://lisan-exams.blogspot.com/2026/12/blog-post_19.html",
+   "title": "إزاي تقرا نتيجة الآيلتس صح (وأغلب الناس بتقراها غلط)",
+   "archetype": "grid"
+  },
+  "202612-blog-post": {
+   "file": "202612-blog-post.png",
+   "alt": "مقارنة بين اللي الناس بتفتكره سبب الدرجة، واللي بيفرق فعلًا: الامتحان بيقيس إنت بتعمل إيه في أربع أجزاء بقواعد تصحيح معروفة، مش مستواك في الإنجليزي بس",
+   "post": "https://lisan-exams.blogspot.com/2026/12/blog-post.html",
+   "title": "آيلتس: أخطاء بتضيّع درجات ومالهاش علاقة بمستواك في الإنجليزي",
+   "archetype": "compare"
+  },
+  "exams": {
+   "file": "exams.png",
+   "alt": "بطاقة رقم: ١٧ امتحانًا دوليًا في ٨ لغات، لكل واحد صفحة كاملة فيها الشكل والأقسام ومقياس الدرجة والصلاحية والرسوم",
+   "post": "https://lisan-exams.blogspot.com/2026/12/exams.html",
+   "title": "كل امتحانات اللغات الدولية — قائمة كاملة",
+   "archetype": "stat"
+  },
+  "compare": {
+   "file": "compare.png",
+   "alt": "بطاقة رقم: ٨ لغات في صفحة المقارنة، ومعاها مساعد اختيار ومحوّل درجات بين مقاييس الامتحانات المختلفة",
+   "post": "https://lisan-exams.blogspot.com/2026/12/compare.html",
+   "title": "مقارنة امتحانات اللغات + مساعد اختيار + محوّل درجات",
+   "archetype": "stat"
+  },
+  "prices": {
+   "file": "prices.png",
+   "alt": "بطاقة رقم: ١٩ امتحانًا ومسارًا في جدول الأسعار والمواعيد، وآخر تحقق من الأرقام كان ١٥ ديسمبر ٢٠٢٦",
+   "post": "https://lisan-exams.blogspot.com/2026/12/prices.html",
+   "title": "أسعار ومواعيد امتحانات اللغات في مصر والعالم",
+   "archetype": "stat"
+  },
+  "prep": {
+   "file": "prep.png",
+   "alt": "بطاقة رقم: ٨ أسابيع خطة الاستعداد لامتحانات اللغات، وخمس قواعد أساسية بتسبق أي كتاب",
+   "post": "https://lisan-exams.blogspot.com/2026/12/prep.html",
+   "title": "الاستعداد لامتحانات اللغات: نظام ومواد وخطة 8 أسابيع",
+   "archetype": "stat"
+  },
+  "roadmap": {
+   "file": "roadmap.png",
+   "alt": "بطاقة رقم: يوم واحد هو الخطوة الأولى في خريطة الوصول للنتيجة، والهدف مش «أريد الإنجليزية» بل هدف محدد",
+   "post": "https://lisan-exams.blogspot.com/2026/12/roadmap.html",
+   "title": "من الفكرة إلى النتيجة: خريطة كاملة لامتحانات اللغات",
+   "archetype": "stat"
+  },
+  "directory": {
+   "file": "directory.png",
+   "alt": "بطاقة رقم: ٥٠ رابطًا في دليل المصادر، كلها مجانية أو رسمية، والجهات الرسمية هي المصدر الأول لكل معلومة",
+   "post": "https://lisan-exams.blogspot.com/2026/12/directory.html",
+   "title": "دليل المصادر الرسمية والمجانية لامتحانات اللغات",
+   "archetype": "stat"
+  },
+  "202612-faq": {
+   "file": "202612-faq.png",
+   "alt": "شبكة أرقام للأسئلة الشائعة: ٢٨ سؤالًا موزعة على ست مجموعات — الاختيار والتسجيل والدرجات والاستعداد والنتائج والمال",
+   "post": "https://lisan-exams.blogspot.com/2026/12/faq.html",
+   "title": "أسئلة شائعة عن امتحانات اللغات",
+   "archetype": "grid"
+  },
+  "about": {
+   "file": "about.png",
+   "alt": "مقارنة بين دور الموقع كمرجع مستقل بيجمع المقارنة والشرح، ودور الجهات الرسمية كمصدر أول لكل رقم وشكل ورسوم",
+   "post": "https://lisan-exams.blogspot.com/2026/12/about.html",
+   "title": "عن الموقع والمنهجية",
+   "archetype": "compare"
+  },
+  "samples": {
+   "file": "samples.png",
+   "alt": "مقارنة بين جزئي نموذج السؤال: السؤال بشكل الامتحان، والإجابة المشروحة اللي بتقول ليه دي إجابة",
+   "post": "https://lisan-exams.blogspot.com/2026/12/samples.html",
+   "title": "نماذج أسئلة مشروحة لامتحانات اللغات",
+   "archetype": "compare"
+  },
+  "contact": {
+   "file": "contact.png",
+   "alt": "بطاقة رقم: يومان إلى ثلاثة هي مدة الرد المعتادة على الرسائل، وكل رسالة بتتقري",
+   "post": "https://lisan-exams.blogspot.com/2026/12/contact.html",
+   "title": "اتصل بنا",
+   "archetype": "stat"
+  },
+  "privacy": {
+   "file": "privacy.png",
+   "alt": "بطاقة تاريخ: ١٥ ديسمبر ٢٠٢٦ هو تاريخ آخر تحديث لسياسة الخصوصية",
+   "post": "https://lisan-exams.blogspot.com/2026/12/privacy.html",
+   "title": "سياسة الخصوصية",
+   "archetype": "stat"
+  },
+  "202612-cae": {
+   "file": "202612-cae.png",
+   "alt": "بطاقة رقم: شهادة كامبريدج C1 Advanced صلاحيتها مالهاش نهاية، فهي شهادة مش نتيجة امتحان بتخلص",
+   "post": "https://lisan-exams.blogspot.com/2026/12/cae.html",
+   "title": "كامبريدج C1 (Cambridge C1 Advanced (CAE)) — الشكل والدرجات والرسوم والمواعيد",
+   "archetype": "stat"
+  },
+  "cils": {
+   "file": "cils.png",
+   "alt": "شبكة أرقام لامتحان CILS الإيطالي: النجاح ٥٥٪ في كل قسم لوحده، والنتيجة مالهاش صلاحية، وستة مستويات من A1 لـC2",
+   "post": "https://lisan-exams.blogspot.com/2026/12/cils.html",
+   "title": "CILS: النجاح ٥٥٪ في كل قسم — والنتيجة مالهاش صلاحية",
+   "archetype": "grid"
+  },
+  "dele": {
+   "file": "dele.png",
+   "alt": "شبكة أرقام لامتحان DELE الإسباني: النجاح ٦٠٪ في كل مجموعة أقسام، والنتيجة صالحة مدى الحياة، والمدة من ساعتين و١٥ دقيقة لـ٤ ساعات",
+   "post": "https://lisan-exams.blogspot.com/2026/12/dele.html",
+   "title": "ديلي DELE: ٦٠٪ في كل مجموعة أقسام — والنتيجة مدى الحياة",
+   "archetype": "grid"
+  },
+  "delf": {
+   "file": "delf.png",
+   "alt": "بطاقة رقم: ٥٠ من ١٠٠ هي درجة النجاح في ديلف/دالف، بس لازم كمان ٥ من ٢٥ في كل قسم لوحده، والمدة من ساعة و٢٠ دقيقة لـ٤ ساعات",
+   "post": "https://lisan-exams.blogspot.com/2026/12/delf.html",
+   "title": "ديلف/دالف: ٥٠ من ١٠٠ للنجاح — بس لازم ٥ من ٢٥ في كل قسم",
+   "archetype": "stat"
+  },
+  "202612-det": {
+   "file": "202612-det.png",
+   "alt": "شبكة أرقام لامتحان دوولينجو: الدرجة من ١٠ لـ١٦٠، والمدة ساعة واحدة، والصلاحية سنتان، والرسوم ٧٠ دولارًا",
+   "post": "https://lisan-exams.blogspot.com/2026/12/det.html",
+   "title": "دوولينجو: من ١٠ إلى ١٦٠ في ساعة — و٧٠ دولارًا",
+   "archetype": "grid"
+  },
+  "goethe": {
+   "file": "goethe.png",
+   "alt": "بطاقة رقم: ٦٠ من ١٠٠ درجة النجاح في امتحان غوته، وكل وحدة بتتقاس لوحدها مش في المجموع",
+   "post": "https://lisan-exams.blogspot.com/2026/12/goethe.html",
+   "title": "غوته: ٦٠ من ١٠٠ للنجاح — وكل وحدة بتتقاس لوحدها",
+   "archetype": "stat"
+  },
+  "202612-hsk": {
+   "file": "202612-hsk.png",
+   "alt": "بطاقة رقم: ١٨٠ من ٣٠٠ هي درجة النجاح في HSK، والدرجة الكاملة من ٠ لـ٣٠٠ لكل مستوى، وفيه نسخة جديدة من ديسمبر ٢٠٢٦",
+   "post": "https://lisan-exams.blogspot.com/2026/12/hsk.html",
+   "title": "HSK: ١٨٠ من ٣٠٠ = نجاح، والدرجة من ٠ إلى ٣٠٠ لكل مستوى",
+   "archetype": "stat"
+  },
+  "ielts": {
+   "file": "ielts.png",
+   "alt": "شبكة أرقام لامتحان الآيلتس: المدة ساعتان و٤٥ دقيقة، والدرجة من ٠ لـ٩ بنصف درجة، والصلاحية سنتان، وللتسجيل المهني والهجرة والدراسة",
+   "post": "https://lisan-exams.blogspot.com/2026/12/ielts.html",
+   "title": "آيلتس: ساعتان و٤٥ دقيقة، ودرجة من ٠ إلى ٩ — الرسوم في مصر ١٠٬٢٠٠ ج.م",
+   "archetype": "grid"
+  },
+  "jlpt": {
+   "file": "jlpt.png",
+   "alt": "مقارنة بين درجة النجاح في مستويي JLPT: ٨٠ من ١٨٠ في N5، و١٠٠ من ١٨٠ في N1، والمدة من ٩٠ لـ١٧٠ دقيقة",
+   "post": "https://lisan-exams.blogspot.com/2026/12/jlpt.html",
+   "title": "JLPT: ٨٠ من ١٨٠ لـN5 و١٠٠ من ١٨٠ لـN1 — والمدة ٩٠ لـ١٧٠ دقيقة",
+   "archetype": "compare"
+  },
+  "202612-oet": {
+   "file": "202612-oet.png",
+   "alt": "بطاقة رقم: ٤٨ ساعة هي مدة ظهور نتيجة OET في النسخة الحاسوبية، والدرجة من A لـE لكل قسم",
+   "post": "https://lisan-exams.blogspot.com/2026/12/oet.html",
+   "title": "OET: من A إلى E لكل قسم — والنتيجة في ٤٨ ساعة للحاسوبي",
+   "archetype": "stat"
+  },
+  "202612-pte": {
+   "file": "202612-pte.png",
+   "alt": "شبكة أرقام لامتحان PTE Academic: الدرجة من ١٠ لـ٩٠، والمدة ساعتان، والرسوم ٨٬٦٠٠ جنيه مصري",
+   "post": "https://lisan-exams.blogspot.com/2026/12/pte.html",
+   "title": "PTE Academic: من ١٠ إلى ٩٠ في ساعتين — والرسوم ٨٬٦٠٠ ج.م",
+   "archetype": "grid"
+  },
+  "siele": {
+   "file": "siele.png",
+   "alt": "شبكة أرقام لامتحان SIELE الإسباني: ١٠٠٠ درجة موزعة على أربع مهارات، والنتيجة صالحة خمس سنوات",
+   "post": "https://lisan-exams.blogspot.com/2026/12/siele.html",
+   "title": "SIELE: ١٠٠٠ درجة على ٤ مهارات — والنتيجة صالحة ٥ سنوات",
+   "archetype": "grid"
+  },
+  "202612-tcf": {
+   "file": "202612-tcf.png",
+   "alt": "بطاقة رقم: ٦٩٩ هي أعلى درجة في TCF، والمقياس من ١٠٠ لـ٦٩٩، والمدة ساعة و٣٥ دقيقة",
+   "post": "https://lisan-exams.blogspot.com/2026/12/tcf.html",
+   "title": "TCF: من ١٠٠ إلى ٦٩٩ درجة في ساعة و٣٥ دقيقة",
+   "archetype": "stat"
+  },
+  "testdaf": {
+   "file": "testdaf.png",
+   "alt": "مقارنة بين مستويات TDN في TestDaF: ٣ و٤ و٥ لكل قسم، والمطلوب عادة ٤ في الأقسام الأربعة، والمدة نحو ٣ ساعات و١٠ دقائق",
+   "post": "https://lisan-exams.blogspot.com/2026/12/testdaf.html",
+   "title": "TestDaF: TDN ٣/٤/٥ — والمطلوب عادة ٤ في الأربع أقسام",
+   "archetype": "compare"
+  },
+  "toefl": {
+   "file": "toefl.png",
+   "alt": "شبكة أرقام لتوفل iBT: المدة ساعتان، والدرجة من ٠ لـ١٢٠، والرسوم ١٨٠ دولارًا في مصر، وشكله اتغيّر جذريًا في ٢٠٢٦",
+   "post": "https://lisan-exams.blogspot.com/2026/12/toefl.html",
+   "title": "توفل iBT: ساعتان، ودرجة من ٠ إلى ١٢٠ — و١٨٠ دولارًا في مصر",
+   "archetype": "grid"
+  },
+  "toeic": {
+   "file": "toeic.png",
+   "alt": "بطاقة رقم: ٩٩٠ درجة كاملة في TOEIC، والمدة ساعتان، والامتحان قسمين بس: استماع وقراءة",
+   "post": "https://lisan-exams.blogspot.com/2026/12/toeic.html",
+   "title": "TOEIC: ٩٩٠ درجة في ساعتين — قسمين بس: استماع وقراءة",
+   "archetype": "stat"
+  },
+  "topik": {
+   "file": "topik.png",
+   "alt": "مقارنة بين نسختي TOPIK الكوري: ٢٠٠ درجة في TOPIK I و٣٠٠ في TOPIK II",
+   "post": "https://lisan-exams.blogspot.com/2026/12/topik.html",
+   "title": "TOPIK: ٢٠٠ درجة لـTOPIK I و٣٠٠ لـTOPIK II",
+   "archetype": "compare"
+  },
+  "index": {
+   "file": "index.png",
+   "alt": "شبكة أرقام عن مرجع لسان: ١٧ امتحانًا في ٨ لغات في مرجع واحد، محدّث ١٥ ديسمبر ٢٠٢٦",
+   "post": "https://lisan-exams.blogspot.com/2026/12/index.html",
+   "title": "لسان — مرجع امتحانات اللغات الدولية (آيلتس، توفل، ديلف، غوته…)",
+   "archetype": "grid"
+  }
+ }
+}
