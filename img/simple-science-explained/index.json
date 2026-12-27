@@ -1,0 +1,238 @@
+{
+ "blog": "simple-science-explained",
+ "base": "https://msalah3003-blip.github.io/oneworld-explained/img/simple-science-explained/",
+ "count": 33,
+ "images": {
+  "loss-and-damage-fund-first-836m": {
+   "file": "loss-and-damage-fund-first-836m.png",
+   "alt": "بطاقة رقم: ٨٣.٦ مليون دولار أول دفعة من صندوق الأمم المتحدة للخسائر والأضرار المناخية، اتقسمت على خمس دول: أرمينيا وكوت ديفوار وجامايكا والصومال وفانواتو",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/loss-and-damage-fund-first-836m.html",
+   "title": "صندوق الخسائر والأضرار: أول 83.6 مليون دولار لخمس دول",
+   "archetype": "stat"
+  },
+  "moon-btats-naqs-trab": {
+   "file": "moon-btats-naqs-trab.png",
+   "alt": "مقارنة بين تراب القمر زي ما هو وتراب قمر مضاف له كومبوست دودي: الأول فقير في المادة العضوية وفيه معادن ثقيلة بتضرّ الجذور، والتاني البطاطس بتنمو فيه",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/moon-btats-naqs-trab.html",
+   "title": "بطاطس على القمر: إيه اللي ناقص في تراب القمر؟",
+   "archetype": "compare"
+  },
+  "bci-third-never-gain-control": {
+   "file": "bci-third-never-gain-control.png",
+   "alt": "مقارنة بين تفسيرين لفشل التحكم في الكمبيوتر بالدماغ: إن الدماغ مش متدرب، وإن الواجهة نفسها بتصارع الدماغ — وبحث جامعة ييل بيقول التاني",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/bci-third-never-gain-control.html",
+   "title": "ليه ثلث الناس مش بيقدروا يتحكموا في الكمبيوتر بدماغهم؟",
+   "archetype": "compare"
+  },
+  "why-iron-rusts-copper-patina": {
+   "file": "why-iron-rusts-copper-patina.png",
+   "alt": "مقارنة بين الحديد والنحاس في الهوا والمية: الحديد بيعمل طبقة بنية بتتاكل وتكبر، والنحاس بيخضرّ بطبقة بتحميه وتوقف التآكل",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/why-iron-rusts-copper-patina.html",
+   "title": "ليه الحديد بيصدي والنحاس بيخضر؟",
+   "archetype": "compare"
+  },
+  "why-satellites-stay-in-orbit": {
+   "file": "why-satellites-stay-in-orbit.png",
+   "alt": "خط زمني للمدار: ترمي الحجر فيقع قريب، ترميه أسرع فيروح أبعد وبعدين يقع، وترميه بسرعة كفاية فيقع طول الوقت والأرض بتلف تحته",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/why-satellites-stay-in-orbit.html",
+   "title": "إزاي القمر الصناعي بيفضل في مداره ومابيقعش؟",
+   "archetype": "timeline"
+  },
+  "202612-blog-post-511": {
+   "file": "202612-blog-post-511.png",
+   "alt": "مقارنة بين تفسيرين لغياب الصوت في الفضاء: إن الفراغ حاجة هادية، وإن الفراغ مفيهوش حاجة تنقل الاهتزاز — والتاني هو الصح",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/blog-post_511.html",
+   "title": "ليه الصوت مش بينتقل في الفضاء؟ الفراغ مش هادي، هو فاضي",
+   "archetype": "compare"
+  },
+  "202612-blog-post-660": {
+   "file": "202612-blog-post-660.png",
+   "alt": "مقارنة بين كمبيوتر عادي وكمبيوتر كمي: العادي بياخد ملايين السنين على مسألة التشفير، والكمي بيهدد إنه يحلها في وقت قصير",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/blog-post_660.html",
+   "title": "ليه تشفير النت الحالي في خطر لما الكمبيوتر الكمي يكبر؟",
+   "archetype": "compare"
+  },
+  "202612-blog-post-15": {
+   "file": "202612-blog-post-15.png",
+   "alt": "سلم تلات حاجات بتحصل في الورق القديم: تفاعل كيميائي بطيء، تغيّر في اللون، وقصر في العمر — والاتنين بيحصلوا في نفس الوقت",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/blog-post_15.html",
+   "title": "ليه الورق القديم بيصفرّ؟ التفاعل اللي شغال من أول يوم طبع",
+   "archetype": "ladder"
+  },
+  "recycling-line": {
+   "file": "recycling-line.png",
+   "alt": "سلم تلات نتايج لحاجة مش بتتدور في السلة: الشحنة كلها بتتوقف، اللي جنبها بيروح مكب النفايات، والقيمة اللي كانت هتترجع بتضيع",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/recycling-line.html",
+   "title": "إيه اللي بيوقف خط إعادة التدوير؟ حاجة واحدة غلط في السلة",
+   "archetype": "ladder"
+  },
+  "how-many-oceans": {
+   "file": "how-many-oceans.png",
+   "alt": "مقارنة بين إجابتين لعدد محيطات العالم: أربعة في التصنيف التقليدي، وخمسة بعد ما اتضاف المحيط الجنوبي — والفرق في الأسماء والحدود مش في كمية المية",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/how-many-oceans.html",
+   "title": "كام محيط في العالم؟ الإجابة بتختلف حسب مين بيسأل",
+   "archetype": "compare"
+  },
+  "202612-blog-post-754": {
+   "file": "202612-blog-post-754.png",
+   "alt": "مقارنة بين التفسير المنتشر والحقيقي لصوت البحر في الصدفة: المنتشر إن الصدفة شايلة صوت البحر، والحقيقي إنها بتغيّر شكل صوت الأوضة اللي انت فيها",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/blog-post_754.html",
+   "title": "ليه بتسمع صوت البحر في الصدفة؟",
+   "archetype": "compare"
+  },
+  "202612-blog-post-12": {
+   "file": "202612-blog-post-12.png",
+   "alt": "مقارنة بين نفخة الشمعة ونفخة الجمرة: الاتنين نفس الهوا، والفرق في سرعة سحب الحرارة — الشمعة مش بتعوّض والحمرة بتزيد",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/blog-post_12.html",
+   "title": "ليه النَفَس بيطفي الشمعة وبيشعل الجمرة؟",
+   "archetype": "compare"
+  },
+  "202612-blog-post-10": {
+   "file": "202612-blog-post-10.png",
+   "alt": "مقارنة بين اللونين في ضوء النهار: البنفسجي بيتشتت أكتر من الأزرق في الغلاف الجوي، لكن العين أقل حساسية للبنفسجي، فالسما بتبان زرقا",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/blog-post_10.html",
+   "title": "لماذا السماء زرقاء وليست بنفسجية؟",
+   "archetype": "compare"
+  },
+  "202612-blog-post-291": {
+   "file": "202612-blog-post-291.png",
+   "alt": "تلات كروت بتوصف طريقة الشغل: قراءة المصدر الأول، الكتابة بلغة حد مش متخصص، ومراجعة الأرقام قبل التسليم",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/blog-post_291.html",
+   "title": "من الدراسة إلى لغة بسيطة: خدمات كتابة وترجمة أقدمها الآن",
+   "archetype": "cards"
+  },
+  "202612-blog-post-943": {
+   "file": "202612-blog-post-943.png",
+   "alt": "مقارنة بين الفكرة المدرسية والواقع: الفكرة إن الشمس للنهار والقمر لليل، والواقع إن القمر بيبان في النهار عادي لأنه بيعكس ضوء الشمس وموضعه في السما بيسمح بكده",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/blog-post_943.html",
+   "title": "ليه بنشوف القمر في النهار؟",
+   "archetype": "compare"
+  },
+  "202612-blog-post-09": {
+   "file": "202612-blog-post-09.png",
+   "alt": "خط زمني لخط الطيارة الأبيض: عادم سخن بيخرج من المحرك، بيبرد بسرعة في الهوا البارد، وبخار المية بيتحول تلج بيسيب الخط الأبيض",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/blog-post_09.html",
+   "title": "ليه الطيارة بتسيب خط أبيض في السما؟",
+   "archetype": "timeline"
+  },
+  "202612-blog-post-08": {
+   "file": "202612-blog-post-08.png",
+   "alt": "سلم تلات خطوات لشغل الدماغ مع الذاكرة: بيسجّل، بعدين بيختار إيه يستحق يفضل، وبعدين بيفسّر مش بيخزّن كل حاجة",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/blog-post_08.html",
+   "title": "النسيان مش عيب: إزاي الدماغ بيختار إيه يتنسي",
+   "archetype": "ladder"
+  },
+  "202612-1989": {
+   "file": "202612-1989.png",
+   "alt": "خط زمني لتطعيم الحصبة: قبل ١٩٨٩ كانت الجرعة واحدة لغالب الناس، وبعد ١٩٨٩ بقت جرعتين — وده اللي بيخلي سؤال «أنا محمي؟» ليه إجابة بتختلف حسب تاريخ التطعيم",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/1989.html",
+   "title": "لقاح الحصبة قبل 1989: هل انت محمي فعلًا؟",
+   "archetype": "timeline"
+  },
+  "202612-blog-post": {
+   "file": "202612-blog-post.png",
+   "alt": "مقارنة بين الفرض القديم والواقع: لو الكون لا نهائي وقديم بلا بداية المفروض السما تبقى مضيئة زي سطح نجم، والواقع إنها مظلمة — وده اللي بيحل المفارقة",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/blog-post.html",
+   "title": "مفارقة أولبرز: ليه السما مش مضيئة بالليل؟",
+   "archetype": "compare"
+  },
+  "same-side-of-the-moon": {
+   "file": "same-side-of-the-moon.png",
+   "alt": "خط زمني لدوران القمر: بيلف حوالين نفسه في نفس الزمن اللي بيلف فيه حوالين الأرض، فالنتيجة إن نفس النصف بيفضل مواجه لنا",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/same-side-of-the-moon.html",
+   "title": "ليه بنشوف وش واحد بس من القمر؟",
+   "archetype": "timeline"
+  },
+  "lightning-thunder": {
+   "file": "lightning-thunder.png",
+   "alt": "مقارنة بين تفسيرين لتجاعيد الصوابع في المية: إن الجلد شرب مية وانتفخ، وإن الجلد بيتقلّص — والدليل إن التورم كان هيكبّر الصباع مش يعمل تجاعيد",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/lightning-thunder.html",
+   "title": "ليه صوابعك بتتجعد في المية؟",
+   "archetype": "compare"
+  },
+  "water-ice": {
+   "file": "water-ice.png",
+   "alt": "مقارنة بين المية وباقي المواد: معظم المواد بتتقل لما تتجمد، والمية بتخف — عشان كده الجليد كثافته أقل وبيطفو",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/water-ice.html",
+   "title": "الجليد بيطفو: إيه اللي بيخلي المية تتمدّد وهي بتتجمد",
+   "archetype": "compare"
+  },
+  "snow-forms": {
+   "file": "snow-forms.png",
+   "alt": "مقارنة بين حاجتين بيخلطهم الناس: المطر اللي بيتجمد وهو نازل بيدي حبيبات جليد صغيرة لامعة، والندفة بتتكوّن في السحابة بطريقة تانية خالص",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/snow-forms.html",
+   "title": "التلج مش مطر اتجمّد: إزاي بتتكوّن النُدفة؟",
+   "archetype": "compare"
+  },
+  "earthquake-magnitude": {
+   "file": "earthquake-magnitude.png",
+   "alt": "جدول تلات حاجات بتختلط في كلام الزلازل: القوة (المقدار)، والشدة (اللي بتحسه تحت رجلك)، والطاقة اللي الزلزال بيطلقها",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/earthquake-magnitude.html",
+   "title": "الزلزال مش رقم واحد: القوة والطاقة واللي بتحسه تحت رجلك",
+   "archetype": "grid"
+  },
+  "radon-home": {
+   "file": "radon-home.png",
+   "alt": "بطاقة: الرادون تاني أهم سبب لسرطان الرئة بعد التدخين، وهو غاز مالوش لون ولا ريحة بيتكوّن من تحلل اليورانيوم في التربة والصخور وبيتجمّع جوه البيوت",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/radon-home.html",
+   "title": "الرادون في البيت: الغاز اللي مش بتشمّه",
+   "archetype": "stat"
+  },
+  "black-holes-light": {
+   "file": "black-holes-light.png",
+   "alt": "مقارنة بين جاذبية عادية وجاذبية ثقب أسود: في العادي بتحتاج سرعة هروب محدودة، وفي الثقب الأسود السرعة المطلوبة أكبر من سرعة الضوء نفسه",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/black-holes-light.html",
+   "title": "الثقب الأسود: ليه الضوء نفسه مش بيهرب منه؟",
+   "archetype": "compare"
+  },
+  "climate-evidence": {
+   "file": "climate-evidence.png",
+   "alt": "جدول تلات مجموعات قياس مستقل بتتفق على نفس الاتجاه: حرارة الهوا، ومساحة الجليد، ومستوى البحر",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/climate-evidence.html",
+   "title": "أدلة تغير المناخ: الأرقام اللي بتقيسها ناسا وNOAA",
+   "archetype": "grid"
+  },
+  "sky-blue": {
+   "file": "sky-blue.png",
+   "alt": "مقارنة بين وقتين لنفس السبب: في النهار مسار الضوء قصير فالأزرق هو اللي بيتشتت، ووقت الغروب المسار أطول فالأحمر هو اللي بيوصل",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/sky-blue.html",
+   "title": "ليه السما زرقا، وليه الغروب بيبقى أحمر؟",
+   "archetype": "compare"
+  },
+  "why-ocean-salty": {
+   "file": "why-ocean-salty.png",
+   "alt": "خط زمني لملوحة البحر: أملاح بتتآكل من الصخور، الأنهار بتشيلها للبحر، والمية بتتبخّر وبتسيب الملح وراها",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/why-ocean-salty.html",
+   "title": "ليه مية البحر مالحة؟ الميزان بين الملح اللي بيدخل واللي بيخرج",
+   "archetype": "timeline"
+  },
+  "how-planes-fly": {
+   "file": "how-planes-fly.png",
+   "alt": "مقارنة بين تفسيرين لطيران الطيارة: إن فيه شفط من فوق الجناح، وإن الجناح بيغيّر اتجاه الهوا فيستقبل قوة معاكسة ترفعه",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/how-planes-fly.html",
+   "title": "الطيارة بتطير إزاي؟ الرفع مش شفط",
+   "archetype": "compare"
+  },
+  "handwashing-20-seconds": {
+   "file": "handwashing-20-seconds.png",
+   "alt": "بطاقة رقم: ٢٠ ثانية هي الفرق بين غسلة سريعة وغسلة صح — الوقت مش كبير، لكن النتيجة بتختلف",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/handwashing-20-seconds.html",
+   "title": "غسل الإيدين 20 ثانية: الفرق في النتيجة",
+   "archetype": "stat"
+  },
+  "fridge-safety": {
+   "file": "fridge-safety.png",
+   "alt": "مقارنة بين عاملين بيحددوا سلامة الأكل في التلاجة: درجة الحرارة اللي بيقعد عليها، والوقت اللي قعد فيه برة قبل ما يدخل",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/fridge-safety.html",
+   "title": "سلامة التلاجة: الرقم اللي كل حاجة بتدور حواليه",
+   "archetype": "compare"
+  },
+  "longer-summer-days": {
+   "file": "longer-summer-days.png",
+   "alt": "مقارنة بين تفسيرين لطول النهار في الصيف: إن الأرض قربت من الشمس، وإن محور الأرض مايل فالنصف المايل بياخد ضوء أطول",
+   "post": "https://simple-science-explained.blogspot.com/2026/12/longer-summer-days.html",
+   "title": "ليه النهار أطول في الصيف؟ الميل مش القرب",
+   "archetype": "compare"
+  }
+ }
+}
