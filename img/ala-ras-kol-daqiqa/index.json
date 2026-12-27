@@ -2,7 +2,7 @@
  "blog": "ala-ras-kol-daqiqa",
  "blog_id": "3042302932761023030",
  "base": "https://msalah3003-blip.github.io/oneworld-explained/img/ala-ras-kol-daqiqa/",
- "count": 72,
+ "count": 73,
  "images": {
   "22-2027-3576": {
    "file": "22-2027-3576.png",
@@ -507,6 +507,13 @@
    "post": "https://ala-ras-kol-daqiqa.blogspot.com/2026/12/blog-post_938.html",
    "title": "ستارشيب: سبيس إكس بتحاول النهاردة تلتقط المرحلة العليا لأول مرة",
    "arch": "timeline"
+  },
+  "202612-blog-post-27": {
+   "file": "202612-blog-post-27.png",
+   "alt": "مقارنة بين حاجتين الفريق فصل بينهم في تجربة على الجرذ الخلدي العاري: وجود الملكة وسط المستعمرة، والإشارة الريحية اللي بتتركها، والفرق بين الاتنين هو اللي خلّى النتيجة مهمة",
+   "post": "https://ala-ras-kol-daqiqa.blogspot.com/2026/12/blog-post_27.html",
+   "title": "ليه أنثى واحدة بس بتخلّف في مستعمرة الجرذ الخلدي العاري؟",
+   "archetype": "compare"
   }
  }
 }
