@@ -1,0 +1,31 @@
+{
+ "blog": "little-hearts-world",
+ "base": "https://msalah3003-blip.github.io/oneworld-explained/img/little-hearts-world/",
+ "count": 4,
+ "images": {
+  "harf-haa": {
+   "file": "harf-haa.png",
+   "alt": "بطاقة حرف الحاء: الحرف بخط كبير داخل مربع على اليمين، وتحته أمثلة كلمات حل · حقيبة · حذاء، وسطر يقول كراسة ٥ صفحات للأطفال من ٤ لـ٦ سنين",
+   "source": "channels-agent",
+   "post": ""
+  },
+  "harf-khaa": {
+   "file": "harf-khaa.png",
+   "alt": "بطاقة حرف الخاء: الحرف بخط كبير داخل مربع على اليمين، وتحته أمثلة كلمات خبز · خيمة · خيط، وسطر يقول كراسة ٥ صفحات للأطفال من ٤ لـ٦ سنين",
+   "source": "channels-agent",
+   "post": ""
+  },
+  "harf-daal": {
+   "file": "harf-daal.png",
+   "alt": "بطاقة حرف الدال: الحرف بخط كبير داخل مربع على اليمين، وتحته أمثلة كلمات دلو · دب · دراجة، وسطر يقول كراسة ٥ صفحات للأطفال من ٤ لـ٦ سنين",
+   "source": "channels-agent",
+   "post": ""
+  },
+  "harf-dhaal": {
+   "file": "harf-dhaal.png",
+   "alt": "بطاقة حرف الذال: الحرف بخط كبير داخل مربع على اليمين، وتحته أمثلة كلمات ذرة · ذهب · ذيل، وسطر يقول كراسة ٥ صفحات للأطفال من ٤ لـ٦ سنين",
+   "source": "channels-agent",
+   "post": ""
+  }
+ }
+}
