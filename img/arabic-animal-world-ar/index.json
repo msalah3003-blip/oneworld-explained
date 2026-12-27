@@ -1,0 +1,413 @@
+{
+ "blog": "arabic-animal-world-ar",
+ "base": "https://msalah3003-blip.github.io/oneworld-explained/img/arabic-animal-world-ar/",
+ "count": 58,
+ "images": {
+  "202612-blog-post-202": {
+   "file": "202612-blog-post-202.png",
+   "alt": "بطاقة رقم: ٥٠ ضعفًا، الفأر بيحرق لكل كيلو من جسمه ٥٠ ضعف اللي الفيل بيحرقه في الراحة، لأن الأيض بيرتفع مع الوزن أس ٠٫٧٥",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_202.html",
+   "title": "ليه الفيل مش بيخس ومش بيتخن؟ الرقم في الأيض لكل كيلو",
+   "archetype": "stat"
+  },
+  "202612-blog-post-378": {
+   "file": "202612-blog-post-378.png",
+   "alt": "مقارنة بين ما تكسبه السلالة المصرية من نحل وما تخسره: تكسب مقاومة الفاروا والسلوك الصحي والنشاط طول السنة، وتخسر في الإنتاج وبتسيب الخلية بسرعة",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_378.html",
+   "title": "أفضل نحل للتربية: السلالة المصرية بين المقاومة والإنتاج",
+   "archetype": "compare"
+  },
+  "202612-blog-post-571": {
+   "file": "202612-blog-post-571.png",
+   "alt": "بطاقة رقم: ٥٠ كيلوجرامًا، الكلاب اللي فوق الوزن ده معرّضة أكتر للإجهاد الحراري في مصر، ومعاها الكلاب ذات الجمجمة المسطّحة",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_571.html",
+   "title": "أفضل كلب يعيش في مصر: السؤال مش «أحسن كلب»، السؤال كلب يتحمّل الحرّ",
+   "archetype": "stat"
+  },
+  "202612-blog-post-381": {
+   "file": "202612-blog-post-381.png",
+   "alt": "مقارنة بين عضة الأسد ١٧٦٨ نيوتن والنمر ١٥٢٥ نيوتن بالمقياس المطلق، وبالنسبة لوزن الجسم بيتقدم النمر ١٢٧ مقابل ١١٢",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_381.html",
+   "title": "هل الأسد أقوى من النمر؟ الرقم المطلق بيقول حاجة، والنسبي بيقول العكس",
+   "archetype": "compare"
+  },
+  "202612-blog-post-424": {
+   "file": "202612-blog-post-424.png",
+   "alt": "شبكة أربع حدود من مواصفة كودكس للعسل: الرطوبة حتى ٢٠٪، والسكروز حتى ٥ جرام لكل ١٠٠ جرام، ونشاط الدياستاز ٨ أو أكتر، وHMF حتى ٤٠ ملليجرام لكل كيلو",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_424.html",
+   "title": "أفضل عسل النحل: الأرقام اللي بتفرّق الحقيقي من المغشوش",
+   "archetype": "grid"
+  },
+  "202612-blog-post-24": {
+   "file": "202612-blog-post-24.png",
+   "alt": "سلم من ثلاث حالات للنمل في البيت: نمل صغير في خط على السكر معناه مصدر أكل والتصرف شيل المصدر وحط طُعم، ونمل مجنّح معناه عش جوه البيت ودوّر على العش، ونمل في خشب رطب معناه تسريب وصلّحه الأول",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_24.html",
+   "title": "معنى النمل في البيت وإزاي تتخلص منه: إمتى يكون تحذير حقيقي؟",
+   "archetype": "ladder"
+  },
+  "202612-blog-post-17": {
+   "file": "202612-blog-post-17.png",
+   "alt": "بطاقة رقم: ٣٢ كاميرا في تجربة الحمام، حطوا على كل طير علامات عاكسة صغيرة، والكاميرات بتعيد بناء وضع جسمه ورأسه عشان تتعرّف كل طير شاف إيه",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_17.html",
+   "title": "الحمام بيحذّر بعضه من غير صوت — بنظرة واحدة",
+   "archetype": "stat"
+  },
+  "202612-blog-post-84": {
+   "file": "202612-blog-post-84.png",
+   "alt": "بطاقة رقم: ٧٥٪ من ٢٧٢ محاولة صيد رُصدت في سبع سنين كانت من ضبع منفرد، حتى مع فرائس أكبر منه بثلاث مرات في الوزن",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_84.html",
+   "title": "الضبع مش كلب ومش قط",
+   "archetype": "stat"
+  },
+  "202612-blog-post-456": {
+   "file": "202612-blog-post-456.png",
+   "alt": "بطاقة رقم: ٣٦٬٠٠٠ فردًا بالغًا هو الحد الأعلى لتقدير القائمة الحمراء للنسر المصري، والحد الأدنى ١٢٬٤٠٠، والتصنيف Endangered",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_456.html",
+   "title": "النسر المصري: من جنوب أوروبا للشرق الأوسط",
+   "archetype": "stat"
+  },
+  "202612-blog-post-6948": {
+   "file": "202612-blog-post-6948.png",
+   "alt": "بطاقة رقم: ٤٫٦٤ أنثى هو متوسط القطيع في دراسة على ٤٦ قطيع أسود في سيرينجيتي، والمدى من ١ لـ٢١ أنثى بالغة، ومعاها تحالف مؤقت من ١ لـ٩ ذكور",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_6948.html",
+   "title": "الأسد مش ملك الغابة",
+   "archetype": "stat"
+  },
+  "202612-blog-post-764": {
+   "file": "202612-blog-post-764.png",
+   "alt": "شبكة أرقام عن إشارات الأرنب: خمس قنوات في نفس اللحظة — الأذنين والجسم والذيل والعين والصوت — وكل قناة فيها ثلاث حالات على الأقل: مرتاح ومتوتر وخايف",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_764.html",
+   "title": "ودن الأرنب مش دليل لوحدها",
+   "archetype": "grid"
+  },
+  "202612-blog-post-520": {
+   "file": "202612-blog-post-520.png",
+   "alt": "بطاقة رقم: ١٩ نوعًا من الحيوانات آكلة اللحوم والعاشبة اختُبرت استجابات الخوف عندها في حديقة كروجر، وفي أربع مواقف مختلفة كان الرد «لا شيء» أو استكشاف",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_520.html",
+   "title": "الفيل بيخاف من الفأر فعلاً؟",
+   "archetype": "stat"
+  },
+  "202612-blog-post-296": {
+   "file": "202612-blog-post-296.png",
+   "alt": "بطاقة رقم: ناقص ٤٥ درجة مئوية حرارة يقف فيها ذكر البطريق الإمبراطور صايمًا على البيضة، ورياح توصل لـ٥٠ مترًا في الثانية",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_296.html",
+   "title": "البطريق اللي بيحضن في العاصفة",
+   "archetype": "stat"
+  },
+  "202612-blog-post-415": {
+   "file": "202612-blog-post-415.png",
+   "alt": "حساب زمن الصدى عند الخفاش: عشرة متر مسافة ÷ ٣٤٤ مترًا في الثانية سرعة الصوت = ٠٫٠٢٩ ثانية، يعني ٢٩ مللي ثانية",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_415.html",
+   "title": "إزاي الخفاش بيشوف بالصوت؟ الصدى اللي بيرسم له الدنيا",
+   "archetype": "worked"
+  },
+  "202612-blog-post-246": {
+   "file": "202612-blog-post-246.png",
+   "alt": "بطاقة رقم: ١٤٥ عينة نمل أبيض سُلّمت لها ميتاجينومات كاملة في دراسة ٢٠٢٢، عشان سؤال واحد: هل وظايف الميكروبات جوه الأمعاء اتغيّرت في ١٥٠ مليون سنة؟",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_246.html",
+   "title": "النمل الأبيض بياكل خشب إزاي؟",
+   "archetype": "stat"
+  },
+  "202612-blog-post-393": {
+   "file": "202612-blog-post-393.png",
+   "alt": "شبكة أرقام عن قنديل البحر الخالد: طوله وعرضه حوالي ٤٫٥ ملليمتر حسب المتحف الطبيعي في لندن، والميدوزا البالغة قطرها ٣٫٣ ملليمتر، وبينها ١٤ و٣٢ لامسة",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_393.html",
+   "title": "قنديل البحر اللي بيرجع طفل تاني: حقيقة «الخلود» اللي في البحر",
+   "archetype": "grid"
+  },
+  "202612-blog-post-112": {
+   "file": "202612-blog-post-112.png",
+   "alt": "بطاقة رقم: ١٨ ساعة هو الحد الأعلى لنوم القطط حسب مؤسسة النوم، والأرقام المتداولة ١٢ لـ١٦، وفيه قطط بتنام أكتر",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_112.html",
+   "title": "القطة بتنام من اتناشر لستاشر ساعة في اليوم",
+   "archetype": "stat"
+  },
+  "202612-blog-post-65": {
+   "file": "202612-blog-post-65.png",
+   "alt": "شبكة أرقام من دراسة Nature ٢٠١٣ على جينومات كلاب وذئاب: ٣٫٨ مليون اختلاف، و٣٦ منطقة في الجينوم، ١٩ منها فيها جينات مهمة في وظايف المخ، و٨ جينات في مسارات تطور الجهاز العصبي",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_65.html",
+   "title": "الكلب مش ذئب مروّض",
+   "archetype": "grid"
+  },
+  "202612-blog-post-409": {
+   "file": "202612-blog-post-409.png",
+   "alt": "شبكة أرقام عن تجربة الصناديق: ٢٣ قطة أوروبية قصيرة الشعر، ١١ ذكرًا و١٢ أنثى، من ملجأ هولندي، على مدى ١٢ يومًا في تجربة عشوائية محكومة",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_409.html",
+   "title": "ليه القطط بتحب الصناديق؟ دراسة من ملجأ هولندي جاوبت",
+   "archetype": "grid"
+  },
+  "202612-blog-post-136": {
+   "file": "202612-blog-post-136.png",
+   "alt": "بطاقة رقم: ١٫٥٨ مللي ثانية لكل متر، وهو الرقم اللي بيفك رقصة النحلة وبيحوّل مدة الاهتزاز لمسافة",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_136.html",
+   "title": "النحلة بترقص عشان تقول مكان الأكل",
+   "archetype": "stat"
+  },
+  "202612-blog-post-889": {
+   "file": "202612-blog-post-889.png",
+   "alt": "بطاقة رقم: ٢٨ سنة بين دراستين على رقبة الزرافة، والتانية وصلت لنتيجة معاكسة للأولى، والقياس الميداني مش بيدعم التفسير الكلاسيكي",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_889.html",
+   "title": "رقبة الزرافة مش للأكل العالي",
+   "archetype": "stat"
+  },
+  "202612-blog-post-264": {
+   "file": "202612-blog-post-264.png",
+   "alt": "بطاقة رقم: ١٠ دقايق بين اختيار الغراب للأداة واستخدامها، وهي من أنضف التجارب على التخطيط عند الغراب الكاليدوني",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_264.html",
+   "title": "الغراب بيخطط قبل ما يعمل",
+   "archetype": "stat"
+  },
+  "202612-blog-post-584": {
+   "file": "202612-blog-post-584.png",
+   "alt": "مقارنة بين الفكرة الشائعة إن السنام بيشيل مية، واللي الدراسة بتقوله: السنام دهن، والتحمّل الحقيقي إن الجسم بيقدر يتحمل فقد ٣٠٪ من وزنه ماء",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_584.html",
+   "title": "سنام الجمل مش بيشيل مية",
+   "archetype": "compare"
+  },
+  "202612-blog-post-513": {
+   "file": "202612-blog-post-513.png",
+   "alt": "بطاقة رقم: ٣٠ مرة في الثانية كانت الفكرة القديمة عن قبض عضلات حنجرة القطة عشان تخرخر، والتفسير العلمي اتغير سنة ٢٠٢٣",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_513.html",
+   "title": "خرخرة القطط: حنجرة بتطلع الصوت من غير عضلات",
+   "archetype": "stat"
+  },
+  "202612-blog-post-271": {
+   "file": "202612-blog-post-271.png",
+   "alt": "بطاقة رقم: ١٠ ملايين نهاية عصبية في ناب النروال، وهو أشهر رقم عن الحوت، ومش مبالغة",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_271.html",
+   "title": "حوت النروال — وحيد قرن البحار اللي قرنه سنّة مش عضم",
+   "archetype": "stat"
+  },
+  "202612-200": {
+   "file": "202612-200.png",
+   "alt": "بطاقة رقم: ٨٠ ألف كيلوجرام وزن حوت الرأس القوسي، وبيشتغل براسه كسفينة كسر جليد عشان يطلع يتنفس",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/200.html",
+   "title": "حوت الرأس القوسي: الحوت اللي بيكسر التلج وبيعيش 200 سنة",
+   "archetype": "stat"
+  },
+  "202612-blog-post-651": {
+   "file": "202612-blog-post-651.png",
+   "alt": "مقارنة بين فراشات الملك الشرقية اللي ممكن تطير أكتر من ٤٬٠٠٠ كيلومتر، والغربية اللي بتوصل ساحل كاليفورنيا بأقل من ٥٠٠ كيلومتر في الغالب",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_651.html",
+   "title": "فراشة بتقطع أربع تلاف كيلومتر ومحدش علّمها",
+   "archetype": "compare"
+  },
+  "202612-blog-post-757": {
+   "file": "202612-blog-post-757.png",
+   "alt": "بطاقة رقم: من ٢٠ لـ٢٥ ضربة في الثانية، وراسه بتتوقف من سرعة ٦ لـ٧ متر في الثانية في كل ضربة",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_757.html",
+   "title": "ليه نقار الخشب مش بيصدّع؟",
+   "archetype": "stat"
+  },
+  "202612-blog-post-72": {
+   "file": "202612-blog-post-72.png",
+   "alt": "بطاقة رقم: ١٢٧٫٤ نانومتر قطر الكريستالات في الطبقة السطحية من جلد الحرباء، بانحراف معياري ١٧٫٨ نانومتر، ومن الرقم ده بيتحدد اللون",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_72.html",
+   "title": "الحرباء بتغيّر لونها ليه؟",
+   "archetype": "stat"
+  },
+  "202612-blog-post-428": {
+   "file": "202612-blog-post-428.png",
+   "alt": "بطاقة رقم: أكثر من ١٠٠ لتر ماء في ١٠ دقايق، والرقم مقاس في دراستين بينهم ٦٧ سنة والاتنين متفقين",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_428.html",
+   "title": "الجمل بيشرب ١٠٠ لتر مية في دقايق — إزاي؟",
+   "archetype": "stat"
+  },
+  "202612-blog-post-736": {
+   "file": "202612-blog-post-736.png",
+   "alt": "شبكة أرقام عن الأخطبوط: ثلاثة قلوب، ودم أزرق، وثمانية أذرع، وأصغر الأنواع حوالي ٥ سنتيمتر",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_736.html",
+   "title": "الأخطبوط: ثلاثة قلوب ودم أزرق",
+   "archetype": "grid"
+  },
+  "202612-blog-post-14": {
+   "file": "202612-blog-post-14.png",
+   "alt": "مقارنة بين نبض قلب الطنان في الطيران، من ١٬٠٠٠ لـ١٬٢٠٠ مرة في الدقيقة أي ١٧ لـ٢٠ مرة في الثانية، وفي الليل بينزل لحد ٤٠ مرة في الدقيقة",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_14.html",
+   "title": "قلب الطنان بيضرب مية مرة في الثانية",
+   "archetype": "compare"
+  },
+  "202612-blog-post-602": {
+   "file": "202612-blog-post-602.png",
+   "alt": "بطاقة تاريخ: سنة ١٨٧٤، وهو أقدم خطأ موثّق في تاريخ دراسة النمل قاطع الورق، إن العلماء كانوا فاكرين إنه بيقطع الورق عشان ياكله",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_602.html",
+   "title": "نمل قاطع الورق: ليه بيشيل ورق مش بياكله؟",
+   "archetype": "stat"
+  },
+  "202612-blog-post-365": {
+   "file": "202612-blog-post-365.png",
+   "alt": "مقارنة بين الصورة الشعبية عن الضبع كآكل بقايا، واللي القياس الميداني بيقوله عن الصيد، وفصل فيها كتاب Social Strategies of Carnivorous Mammalian Predators سنة ٢٠٢٣",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_365.html",
+   "title": "الضبع المرقط: ليه سمعته أسوأ من حقيقته؟",
+   "archetype": "compare"
+  },
+  "202612-blog-post-824": {
+   "file": "202612-blog-post-824.png",
+   "alt": "مقارنة بين حرارة جسم الأرنب النيوزيلندي الأبيض وقت الراحة، من ٣٨٫٥ لـ٣٩٫٥ درجة مئوية، وحرارة الإنسان حوالي ٣٧",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_824.html",
+   "title": "ودن الأرنب: مش للسمع بس، دي مكيّف جسم",
+   "archetype": "compare"
+  },
+  "202612-blog-post-12": {
+   "file": "202612-blog-post-12.png",
+   "alt": "بطاقة رقم: ٣ أمتار طول ناب النروال الحلزوني، وهو سنّة مش قرن، والحوت نفسه بيعيش تحت جليد القطب الشمالي",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_12.html",
+   "title": "ناب النروال: سن مش قرن، وليه الشكل الحلزوني؟",
+   "archetype": "stat"
+  },
+  "202612-blog-post-10": {
+   "file": "202612-blog-post-10.png",
+   "alt": "حساب الانحراف الجانبي في الملاحة الحيوانية: مسافة ١٠٠٠ كيلومتر وخطأ زاوية ١٠ درجات يعطي انحرافًا جانبيًا حوالي ١٧٤ كيلومترًا، ودرجة واحدة تعطي ١٧٫٥",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_10.html",
+   "title": "إزاي الحيوان بيعرف طريقه من غير خريطة؟",
+   "archetype": "worked"
+  },
+  "202612-blog-post-348": {
+   "file": "202612-blog-post-348.png",
+   "alt": "بطاقة رقم: سنة ٢٠٢٢، ورقة في PNAS قدّمت تجميعًا كاملًا لجينوم قنديل البحر الخالد وقارنته بنوع قريب منه بيموت عادي",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_348.html",
+   "title": "قنديل البحر الخالد: إزاي بيرجع طفل تاني؟",
+   "archetype": "stat"
+  },
+  "202612-blog-post-09": {
+   "file": "202612-blog-post-09.png",
+   "alt": "بطاقة رقم: ٢١٢ كيلوهرتز أعلى تردد مسجّل في نداءات الخفاش عند Cloeotis percivali، وأدنى تردد حوالي ١١ كيلوهرتز عند Euderma maculatum",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_09.html",
+   "title": "الخفاش: إزاي بيشوف بالصوت في ضلمة كاملة؟",
+   "archetype": "stat"
+  },
+  "202612-blog-post-714": {
+   "file": "202612-blog-post-714.png",
+   "alt": "بطاقة رقم: ٢٫٧ مللي ثانية متوسط زمن لكمة الروبيان السرعوف، وسرعتها من ١٤ لـ٢٣ مترًا في الثانية، وبها بتكسر الصدفة مرتين",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_714.html",
+   "title": "الروبيان السرعوف: أسرع لكمة في البحر وإزاي بتكسر صدفة مرتين",
+   "archetype": "stat"
+  },
+  "202612-blog-post-244": {
+   "file": "202612-blog-post-244.png",
+   "alt": "حساب تحويل: ٤٠ حركة في الدقيقة اللي لازم مستعمرة النحل تحافظ عليها لردع الفيلة = ٠٫٦٧ حركة في الثانية",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_244.html",
+   "title": "الفيل والنحل: خوف بيتحوّل لإشارة إنذار",
+   "archetype": "worked"
+  },
+  "202612-blog-post-07": {
+   "file": "202612-blog-post-07.png",
+   "alt": "بطاقة رقم: ٢٠٠ سنة، والعمر ده بيتقاس بتقنيات تقدير عمر، وأحدث الدراسات قالت إن الحوت ممكن يعدّي الرقم",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_07.html",
+   "title": "حوت الرأس القوسي: أطول الثدييات عمرًا وإزاي بيتقاس",
+   "archetype": "stat"
+  },
+  "octopus-camouflage": {
+   "file": "octopus-camouflage.png",
+   "alt": "بطاقة رقم: ٤٨٠ نانومتر الطول الموجة الأمثل لاستجابة بروتينات جلد الأخطبوط، والضوء الأزرق هو الأسرع في التغيير",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/octopus-camouflage.html",
+   "title": "الأخطبوط: إزاي جلده بيغيّر لونه من غير عيون؟",
+   "archetype": "stat"
+  },
+  "202612-blog-post-06": {
+   "file": "202612-blog-post-06.png",
+   "alt": "شبكة أرقام عن النسر المصري: طوله بين ٥٨ و٧٠ سنتيمترًا، ووزنه بين ١٫٥ و٢٫٢ كيلوجرام، وجناحاه بيفتحوا ١٧٠ سنتيمترًا، وبيكسر البيض بالحجر",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_06.html",
+   "title": "النسر المصري: الطير اللي بيكسر بيض بالحجر",
+   "archetype": "grid"
+  },
+  "202612-blog-post-04": {
+   "file": "202612-blog-post-04.png",
+   "alt": "بطاقة رقم: ٢–٣ سنين هو سن بداية التزاوج عند الذئاب، وبعضها بيفضل مع نفس الشريك طول العمر، وقصة «الألفا» شالها العلم",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_04.html",
+   "title": "الذئب: قصة «الألفا» اللي العلم شالها",
+   "archetype": "stat"
+  },
+  "202612-blog-post-636": {
+   "file": "202612-blog-post-636.png",
+   "alt": "حساب ساعات النوم بالأنصاف: الإنسان بينام ٨ ساعات بنصين من المخ، يعني ١٦ ساعة-نص في اليوم، والدلفين بينام ٨ ساعات بنص واحد، يعني ٨ ساعات-نص",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_636.html",
+   "title": "الدلفين: إزاي بينام بنص دماغه؟",
+   "archetype": "worked"
+  },
+  "202612-blog-post-354": {
+   "file": "202612-blog-post-354.png",
+   "alt": "مقارنة بين الصورة الشائعة إن خرخرة القطة علامة سعادة، والحقيقة إنها مش دايمًا كده، وإن تفسير الصوت نفسه فضل سؤالًا مفتوحًا لحد ٢٠٢٣",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_354.html",
+   "title": "خرخرة القطة: مش دايمًا علامة سعادة",
+   "archetype": "compare"
+  },
+  "202612-blog-post-330": {
+   "file": "202612-blog-post-330.png",
+   "alt": "بطاقة رقم: ٣ سنتيمتر عرض الخط الواحد على جسم الحمار الوحشي، وعين الذبابة المركّبة بتميّز تفاصيل بزاوية حوالي درجة واحدة",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_330.html",
+   "title": "خطوط الحمار الوحشي: لغز لم يُحسم بعد",
+   "archetype": "stat"
+  },
+  "202612-blog-post-490": {
+   "file": "202612-blog-post-490.png",
+   "alt": "بطاقة رقم: ٧٬٠٠٠ غرفة في العش الواحد، وعمقه من ٣ لـ٦ أمتار تحت الأرض، وبيشيل ملايين الشغالات، وبيتنظّم من غير مدير ولا خريطة مركزية",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_490.html",
+   "title": "عش النمل قاطع الورق: مدينة تحت الأرض بـ٧٠٠٠ غرفة",
+   "archetype": "stat"
+  },
+  "202612-blog-post-724": {
+   "file": "202612-blog-post-724.png",
+   "alt": "حساب نسبة المسافة اللي بتغطيها حاسة الشم في رحلة السلمون: آخر ٥٠ كيلومتر من رحلة ٥٬٠٠٠ كيلومتر يعني ١٪ من الطريق",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_724.html",
+   "title": "السلمون: إزاي بيرجع لنهره عبر آلاف الكيلومترات؟",
+   "archetype": "worked"
+  },
+  "202612-blog-post-916": {
+   "file": "202612-blog-post-916.png",
+   "alt": "بطاقة رقم: ٢٠٠٧، فريق من معهد ماكس بلانك لأبحاث المخ في فرانكفورت ومتحف فيلد للتاريخ الطبيعي اختبر عين خفافيش الفاكهة النهارية، والجملة «أعمى كالخفاش» غلط من أول كلمة",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_916.html",
+   "title": "«أعمى كالخفاش»: الجملة اللي غلط من أول كلمة",
+   "archetype": "stat"
+  },
+  "202612-blog-post-95": {
+   "file": "202612-blog-post-95.png",
+   "alt": "مقارنة بين الفكرة الشائعة إن الحرباء بتغيّر لونها للتمويه، واللي ورقة ٢٠١٥ في Nature Communications لقيته: كريستالات في الجلد بتتظبط وتغيّر اللون",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_95.html",
+   "title": "الحرباء: لماذا تغيّر لونها فعلًا؟",
+   "archetype": "compare"
+  },
+  "202612-blog-post-215": {
+   "file": "202612-blog-post-215.png",
+   "alt": "شبكة أرقام عن الغراب: وزن مخه حوالي ١٠ جرام، وثلاثة أشياء اتقاست عليه فعلًا — تشكيل الأدوات، واختيار الأداة، وعدد الخلايا العصبية",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_215.html",
+   "title": "الغراب: ذكاء اتقاس بتجارب مش بحكايات",
+   "archetype": "grid"
+  },
+  "202612-blog-post-964": {
+   "file": "202612-blog-post-964.png",
+   "alt": "شبكة أرقام عن البطريق الإمبراطور: طوله ١١٥ سنتيمترًا، ووزنه حوالي ٣٨ كيلوجرامًا، وحامل بيضة واحدة على رجليه في أبرد مكان على الأرض",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_964.html",
+   "title": "البطريق الإمبراطور: إزاي بيحضن بيضة في أبرد مكان على الأرض؟",
+   "archetype": "grid"
+  },
+  "202612-blog-post-03": {
+   "file": "202612-blog-post-03.png",
+   "alt": "بطاقة تاريخ: سنة ١٩٧٣، السنة اللي وصل فيها الشغل على رقصة النحلة لجايزة نوبل في الطب، والدراسات درّبت نحل على مسافات من ١٠٠ متر لـ١٬٧٠٠ متر",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_03.html",
+   "title": "رقصة النحلة: كيف تدل نحلة رفيقاتها على الزهور؟",
+   "archetype": "stat"
+  },
+  "202612-blog-post-02": {
+   "file": "202612-blog-post-02.png",
+   "alt": "حساب كمية الماء اللي بيتحملها الجمل: لو وزنه ٥٠٠ كيلوجرام، فـ٣٠٪ من وزنه = ١٥٠ كيلوجرامًا من الماء، وهو الرقم اللي بيقيس قدرته على التحمل",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_02.html",
+   "title": "سنام الجمل: دهن مش مية، والفرق كبير",
+   "archetype": "worked"
+  },
+  "202612-blog-post-01": {
+   "file": "202612-blog-post-01.png",
+   "alt": "بطاقة رقم: ٢٠٢٤، دراسة في Nature Ecology & Evolution أضافت إن الفيلة بتنادي بعضها بأصوات خاصة لكل فرد، مش تقليد لصوت المنادى عليه",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post_01.html",
+   "title": "الفيل: كلام تحت مدى سمع الإنسان",
+   "archetype": "stat"
+  },
+  "202612-blog-post": {
+   "file": "202612-blog-post.png",
+   "alt": "بطاقة رقم: ١٣٠ مليون خلية عصبية في الفصوص البصرية على جانبي الأخطبوط، وده حوالي ضعف اللي اتسجل في مخ الفأر",
+   "post": "https://arabic-animal-world-ar.blogspot.com/2026/12/blog-post.html",
+   "title": "الأخطبوط: ثلاثة قلوب ودم أزرق وعقل موزّع على الأذرع",
+   "archetype": "stat"
+  }
+ }
+}
