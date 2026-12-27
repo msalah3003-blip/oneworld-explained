@@ -1,0 +1,315 @@
+{
+ "blog": "english-bel-arabiyy",
+ "base": "https://msalah3003-blip.github.io/oneworld-explained/img/english-bel-arabiyy/",
+ "count": 44,
+ "images": {
+  "s-es": {
+   "file": "s-es.png",
+   "alt": "جدول أربع خلايا للجمع في الإنجليزية: es بعد s وx وch وsh زي boxes، وies بدل y بعد حرف ساكن زي studies، وكلمات مالهاش جمع خالص زي information، وكلمات شكلها جمع وهي مفرد زي news",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/s-es.html",
+   "title": "الجمع في الإنجليزية: قواعد s وes والجمع الشاذ",
+   "archetype": "grid"
+  },
+  "202612-ed": {
+   "file": "202612-ed.png",
+   "alt": "كارت نطق ed بثلاث حالات: بعد صوت t أو d تنطق إد زي wanted وneeded، وبعد الصوت المهموس تنطق ت زي worked وstopped، وغير كده تنطق د زي played وlived",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/ed.html",
+   "title": "قاعدة ed في الإنجليزية: إمتى تتضاعف وإزاي تنطق",
+   "archetype": "worked"
+  },
+  "and-because-although-however": {
+   "file": "and-because-although-however.png",
+   "alt": "جدول أدوات الربط بأربع وظائف: الإضافة زي and وmoreover، والسبب زي because وsince، والتناقض زي although وhowever، والنتيجة زي so وtherefore",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/and-because-although-however.html",
+   "title": "أدوات الربط في الإنجليزية: and وbecause وalthough وhowever",
+   "archetype": "grid"
+  },
+  "202612-blog-post-830": {
+   "file": "202612-blog-post-830.png",
+   "alt": "كارت الكلام غير المباشر: كل زمن بيرجع خطوة لتحت، المضارع البسيط يبقى ماضي بسيط، والمضارع المستمر يبقى ماضي مستمر، وwill تبقى would",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post_830.html",
+   "title": "الكلام غير المباشر في الإنجليزية: القاعدة والأمثلة والتمرين",
+   "archetype": "worked"
+  },
+  "202612-blog-post-267": {
+   "file": "202612-blog-post-267.png",
+   "alt": "مقارنة بين المضارع البسيط والمضارع المستمر: البسيط لعادة متكررة زي I work every day، والمستمر لحاجة بتحصل دلوقتي زي I am working now",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post_267.html",
+   "title": "المضارع البسيط والمضارع المستمر: الفرق بالجدول والأمثلة",
+   "archetype": "compare"
+  },
+  "can-must-should": {
+   "file": "can-must-should.png",
+   "alt": "جدول الأفعال المساعدة التلاتة: can للقدرة، must للزوم، should للنصيحة، وكلهم بعدهم الفعل بيرجع لشكله الأصلي",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/can-must-should.html",
+   "title": "الأفعال المساعدة can وmust وshould: الفرق والاستخدام",
+   "archetype": "grid"
+  },
+  "in-on-at-0444326362": {
+   "file": "in-on-at-0444326362.png",
+   "alt": "جدول حروف الجر للمكان: in جوه الحاجة، on على السطح أو الخط، at نقطة محددة زي المحطة أو العنوان",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/in-on-at_0444326362.html",
+   "title": "حروف الجر للمكان في الإنجليزية: in وon وat والفرق بينهم",
+   "archetype": "grid"
+  },
+  "202612-blog-post-937": {
+   "file": "202612-blog-post-937.png",
+   "alt": "كارت المبني للمجهول: الجملة المعلوم Someone broke the window بتتحول لـThe window was broken بإننا نشيل الفاعل ونحط be مع التصريف التالت",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post_937.html",
+   "title": "المبني للمجهول في الإنجليزية: التكوين والاستخدام بالأمثلة",
+   "archetype": "worked"
+  },
+  "a-the": {
+   "file": "a-the.png",
+   "alt": "مقارنة بين a وan وthe: a وan لحاجة أول مرة ومش معروفة، وthe لحاجة السامع عارفها أو اتكلمنا عنها قبل كده",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/a-the.html",
+   "title": "a وan وthe: الفرق وأمثلة تحسم الاختيار",
+   "archetype": "compare"
+  },
+  "er-est-more-most": {
+   "file": "er-est-more-most.png",
+   "alt": "سلم المقارنة والتفضيل: cheap تبقى cheaper في المقارنة وthe cheapest في التفضيل، وكل درجة تحت اللي قبلها",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/er-est-more-most.html",
+   "title": "المقارنة والتفضيل في الإنجليزية: er وest وmore وmost",
+   "archetype": "ladder"
+  },
+  "202612-blog-post-641": {
+   "file": "202612-blog-post-641.png",
+   "alt": "ترتيب تكوين السؤال في الإنجليزية على خط: أداة الاستفهام اختيارية، بعدها الفعل المساعد، بعدها الفاعل، وفي الآخر الفعل الأساسي",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post_641.html",
+   "title": "إزاي تكوّن سؤال بالإنجليزية: الترتيب وأدوات الاستفهام",
+   "archetype": "timeline"
+  },
+  "202612-blog-post-755": {
+   "file": "202612-blog-post-755.png",
+   "alt": "بطاقة رقم: ٢٠ جملة بتغطي موقف المطعم كامل من الدخول لطلب الحساب، والجمل بتتكرر بنفس الشكل في أي مطعم",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post_755.html",
+   "title": "الإنجليزية في المطعم والمقهى: جمل الطلب والحساب بحوار كامل",
+   "archetype": "stat"
+  },
+  "202612-3": {
+   "file": "202612-3.png",
+   "alt": "ترتيب التعريف بالنفس في أربع خطوات: الاسم، بعدها المكان، بعدها الشغل أو الدراسة، وفي الآخر ليه بتتعلم إنجليزي",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/3.html",
+   "title": "إزاي تعرّف نفسك بالإنجليزية: ترتيب واضح و3 نماذج كاملة",
+   "archetype": "timeline"
+  },
+  "202612-50": {
+   "file": "202612-50.png",
+   "alt": "بطاقة رقم: ٥٠ جملة إنجليزية يومية مقسّمة حسب الموقف، وكل جملة بترجمتها، بتتبني عليها مئات الجمل التانية",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/50.html",
+   "title": "50 جملة إنجليزية يومية بترجمتها: استخدمها من أول أسبوع",
+   "archetype": "stat"
+  },
+  "202612-100": {
+   "file": "202612-100.png",
+   "alt": "بطاقة رقم: ١٠٠ كلمة إنجليزية أساسية مقسّمة حسب الموقف، ومكتوب جنب كل كلمة نطقها التقريبي",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/100.html",
+   "title": "100 كلمة إنجليزية أساسية للحياة اليومية بالمعنى والنطق",
+   "archetype": "stat"
+  },
+  "202612-blog-post-968": {
+   "file": "202612-blog-post-968.png",
+   "alt": "كارت قراءة الساعة بالإنجليزية: ٧:١٥ تتقرا quarter past seven، و٧:٣٠ half past seven، و٧:٤٥ quarter to eight",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post_968.html",
+   "title": "الوقت بالإنجليزية: إزاي تقرا الساعة وتقولها صح",
+   "archetype": "worked"
+  },
+  "202612-blog-post-927": {
+   "file": "202612-blog-post-927.png",
+   "alt": "جدول أيام الأسبوع والشهور والفصول بالإنجليزية: ٧ أيام، و١٢ شهر، و٤ فصول، مع حرف الجر الصح لكل واحد",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post_927.html",
+   "title": "أيام الأسبوع والشهور والفصول بالإنجليزية: النطق والاختصارات والاستخدام",
+   "archetype": "grid"
+  },
+  "202612-blog-post-900": {
+   "file": "202612-blog-post-900.png",
+   "alt": "سلم الأرقام بالإنجليزية: ١٢ تنتهي عند twelve، وبعدها الأرقام بتتكوّن بـteen، وبعدها العشرات بـty، وبعدها المية والألف والمليون بتركيب",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post_900.html",
+   "title": "الأرقام بالإنجليزية من صفر للمليون: النطق والكتابة والاستخدام",
+   "archetype": "ladder"
+  },
+  "202612-blog-post-19": {
+   "file": "202612-blog-post-19.png",
+   "alt": "جدول الأفعال الشاذة بتلات أنماط: النمط اللي التلات تصريفات فيه زي cut-cut-cut، والنمط اللي التاني والتالت فيه زي buy-bought-bought، والنمط اللي كل تصريف مختلف زي go-went-gone",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post_19.html",
+   "title": "الأفعال الشاذة في الإنجليزية: جدول كامل بالتصريف والمعنى",
+   "archetype": "grid"
+  },
+  "202612-12": {
+   "file": "202612-12.png",
+   "alt": "جدول الأزمنة الاثناشر في الإنجليزية: تلات أزمنة ماضي وحاضر ومستقبل، مضروبة في أربع أشكال بسيط ومستمر وتام وتام مستمر",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/12.html",
+   "title": "شرح الأزمنة الـ12 في الإنجليزية: جدول كامل بالعربي",
+   "archetype": "grid"
+  },
+  "202612-30": {
+   "file": "202612-30.png",
+   "alt": "خطة أول ٣٠ يوم في الإنجليزي مقسّمة أربع مراحل: أسبوع للأساسيات، وأسبوع للكلمات، وأسبوع للاستماع، وأسبوع للتطبيق",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/30.html",
+   "title": "إزاي تبدأ إنجليزي من الصفر: خطة 30 يوم بالتفصيل",
+   "archetype": "timeline"
+  },
+  "some-any": {
+   "file": "some-any.png",
+   "alt": "مقارنة between some وany: some في الجملة المثبتة، وany في النفي والسؤال",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/some-any.html",
+   "title": "امتى نستخدم some وامتى any؟",
+   "archetype": "compare"
+  },
+  "do-make-01517920831": {
+   "file": "do-make-01517920831.png",
+   "alt": "مقارنة بين make وdo: make لما بتطلّع حاجة أو نتيحة، وdo لما بتعمل نشاط أو شغل مش بتطلّع منه حاجة",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/do-make_01517920831.html",
+   "title": "امتى نستخدم do وامتى make؟",
+   "archetype": "compare"
+  },
+  "202612-blog-post-11": {
+   "file": "202612-blog-post-11.png",
+   "alt": "مقارنة بين وجود the وغيابها: the لما الحاجة محددة والسامع عارفها، ومن غير the لما بتتكلم عن حاجة عامة",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post_11.html",
+   "title": "إمتى تحط the قبل الكلمة وإمتى تسيبها؟",
+   "archetype": "compare"
+  },
+  "in-on-at-01983591225": {
+   "file": "in-on-at-01983591225.png",
+   "alt": "كارت تصحيح حروف الجر: in Monday تتصلح on Monday، وat Cairo تتصلح in Cairo، وon 7 o’clock تتصلح at 7 o’clock",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/in-on-at_01983591225.html",
+   "title": "الفرق بين in و on و at في الإنجليزية بالأمثلة",
+   "archetype": "worked"
+  },
+  "202612-18": {
+   "file": "202612-18.png",
+   "alt": "بطاقة رقم: ١٨ مقال من المدونة اتجمعوا في كتاب واحد اسمه «الفرق اللي بيفرق»، كلهم عن الفروق اللي بتلخبط متعلم الإنجليزي",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/18.html",
+   "title": "«الفرق اللي بيفرق»: 18 مقال من المدونة بقوا كتاب",
+   "archetype": "stat"
+  },
+  "wish-hope": {
+   "file": "wish-hope.png",
+   "alt": "مقارنة بين wish وhope: wish لحاجة مش واقعية أو مستحيلة، وhope لحاجة ممكنة بترجوها",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/wish-hope.html",
+   "title": "Wish ولا Hope؟ الفرق في الاستخدام مش في الترجمة",
+   "archetype": "compare"
+  },
+  "past-simple-present-perfect": {
+   "file": "past-simple-present-perfect.png",
+   "alt": "مقارنة بين الماضي البسيط والمضارع التام: الماضي البسيط لوقت محدد خلص، والمضارع التام لحاجة بدأت وليها صلة بالحاضر",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/past-simple-present-perfect.html",
+   "title": "Past Simple ولا Present Perfect؟ السؤال اللي بيحسم الفرق",
+   "archetype": "compare"
+  },
+  "202612-blog-post-07": {
+   "file": "202612-blog-post-07.png",
+   "alt": "خطوات تمرين الشادوينج على خط: تسمع المقطع، بعدها تكرر مع الصوت في نفس اللحظة، بعدها تسجّل نفسك، وفي الآخر تقارن تسجيلك بالأصل",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post_07.html",
+   "title": "الشادوينج: إزاي تدرّب نطقك بتقليد اللي بتسمعه، وإيه اللي البحث بيقوله فعلًا",
+   "archetype": "timeline"
+  },
+  "do-make": {
+   "file": "do-make.png",
+   "alt": "مقارنة بين borrow وlend: borrow لما تاخد حاجة من حد، وlend لما تدّي حاجة لحد، والاتجاه هو الفرق كله",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/do-make.html",
+   "title": "Borrow وLend: الفرق اللي بيوقّع الناس في مواقف محرجة",
+   "archetype": "compare"
+  },
+  "for-since": {
+   "file": "for-since.png",
+   "alt": "مقارنة بين for وsince: for بتحط المدة نفسها، وsince بتحط النقطة اللي الحكاية بدأت منها",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/for-since.html",
+   "title": "For وSince: الفرق الذي يحسمه سؤال واحد",
+   "archetype": "compare"
+  },
+  "few-few-little-little": {
+   "file": "few-few-little-little.png",
+   "alt": "مقارنة بين a few وfew: a few معناها شوية وكفاية، وfew معناها قليلة ومش كفاية، ونفس الفرق في a little وlittle",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/few-few-little-little.html",
+   "title": "Few وA few وLittle وA little: حرف «a» الصغير الذي يقلب المعنى",
+   "archetype": "compare"
+  },
+  "p-b-v-f": {
+   "file": "p-b-v-f.png",
+   "alt": "جدول أربع خلفية نطق: P زي park، وB زي bark، وV زي very، وF زي fairy، والاتنين اللي على الشمال مالهمش مقابل في العربي الفصيح",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/p-b-v-f.html",
+   "title": "أصوات تخلط بينها: P وB وV وF كما ينطقها العرب",
+   "archetype": "grid"
+  },
+  "used-to-be-used-to": {
+   "file": "used-to-be-used-to.png",
+   "alt": "مقارنة بين used to وbe used to: used to عن عادة قديمة انتهت، وbe used to عن حاجة بقت مألوفة دلوقتي",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/used-to-be-used-to.html",
+   "title": "Used to وBe used to: لماذا يتغير المعنى تمامًا؟",
+   "archetype": "compare"
+  },
+  "202612-blog-post-106": {
+   "file": "202612-blog-post-106.png",
+   "alt": "جدول تلات حاجات بتحصل في الكلام السريع: الكلمة اللي بتنتهي بحرف ساكن بتلزق في اللي بعدها، والحرف الساكن المتكرر بيتدغم، والكلمات الصغيرة بتتخفف زي to وand",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post_106.html",
+   "title": "لماذا لا تفهم الإنجليزية السريعة رغم أنك تعرف كلماتها؟",
+   "archetype": "grid"
+  },
+  "phrasal-verbs": {
+   "file": "phrasal-verbs.png",
+   "alt": "بطاقة رقم: ٢٠٠ فعل مركب في قايمة بيحفظها المتعلم ومش بيستعمل منها حاجة، والبديل إنك تتعلمهم من جوه جملة بتستخدمها",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/phrasal-verbs.html",
+   "title": "Phrasal verbs: كيف تتعلمها دون حفظ قوائم طويلة؟",
+   "archetype": "stat"
+  },
+  "much-many-lot-of": {
+   "file": "much-many-lot-of.png",
+   "alt": "جدول الكلمات التلاتة: much مع الاسم اللي ميتعدش، وmany مع الاسم اللي بيتعد، وa lot of مع الاتنين",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/much-many-lot-of.html",
+   "title": "Much وMany وA lot of: مع أي اسم نستعمل ماذا؟",
+   "archetype": "grid"
+  },
+  "since-for": {
+   "file": "since-for.png",
+   "alt": "خط زمني واحد بيوضح الفرق: ٢٠١٩ نقطة بداية بتاخد since، والمدة اللي بعدها خمس سنين بتاخد for، والاتنين بيوصلوا لدلوقتي",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/since-for.html",
+   "title": "Since وFor: كيف تقول منذ متى ولكم من الوقت؟",
+   "archetype": "timeline"
+  },
+  "202612-blog-post-03": {
+   "file": "202612-blog-post-03.png",
+   "alt": "بطاقة رقم: أكتر من ١٠٠ سنة على ما هيرمان إبنغهاوس وصف منحنى النسيان، والفكرة لسه هي أساس المراجعة المتباعدة",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post_03.html",
+   "title": "كيف تحفظ المفردات دون أن تنساها بعد أسبوع؟",
+   "archetype": "stat"
+  },
+  "in-on-at": {
+   "file": "in-on-at.png",
+   "alt": "جدول حروف الجر مع الزمن: in للشهور والسنين، وon للأيام والتواريخ، وat للساعات",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/in-on-at.html",
+   "title": "in وon وat: كيف تختار حرف الجر مع الزمن؟",
+   "archetype": "grid"
+  },
+  "say-tell-speak": {
+   "file": "say-tell-speak.png",
+   "alt": "جدول الأفعال التلاتة: say بتيجي من غير مفعول شخص، وtell لازم بعدها الشخص، وspeak عن اللغة أو الكلام نفسه",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/say-tell-speak.html",
+   "title": "Say وTell وSpeak: متى نستعمل كل فعل؟",
+   "archetype": "grid"
+  },
+  "present-perfect": {
+   "file": "present-perfect.png",
+   "alt": "كارت المضارع التام: الشكل have أو has مع التصريف التالت، والكلمات اللي بتظهر معاه since وfor وalready وyet",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/present-perfect.html",
+   "title": "Present Perfect: متى نستعمله ولماذا يربكنا؟",
+   "archetype": "worked"
+  },
+  "202612-blog-post": {
+   "file": "202612-blog-post.png",
+   "alt": "جدول ستة أخطاء شائعة عند الناطقين بالعربي: حرف الجر الغلط، والفعل المساعد الزيادة، ونسيان s الفاعل، وجمع الاسم اللي ميتعدش، وسن العمر، وdiscuss about",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/blog-post.html",
+   "title": "ست أخطاء يرتكبها الناطقون بالعربية في الإنجليزية، وكيف تتجنبها",
+   "archetype": "grid"
+  },
+  "make-do": {
+   "file": "make-do.png",
+   "alt": "كارت تصحيح make وdo: do a mistake تتصلح make a mistake، وmake homework تتصلح do homework، وdo a decision تتصلح make a decision",
+   "post": "https://english-bel-arabiyy.blogspot.com/2026/12/make-do.html",
+   "title": "Make أم Do؟ الفرق الذي يحيّر كل من يتعلم الإنجليزية",
+   "archetype": "worked"
+  }
+ }
+}
