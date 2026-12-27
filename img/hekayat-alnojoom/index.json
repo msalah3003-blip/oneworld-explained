@@ -1,0 +1,196 @@
+{
+ "blog": "hekayat-alnojoom",
+ "base": "https://msalah3003-blip.github.io/oneworld-explained/img/hekayat-alnojoom/",
+ "count": 27,
+ "images": {
+  "europe-astronaut-programme-vote-2026": {
+   "file": "europe-astronaut-programme-vote-2026.png",
+   "alt": "خط زمني لقرار وكالة الفضاء الأوروبية: وزراء الدول اجتمعوا في روما ١٥ ديسمبر، وصوّتوا لصالح قدرة أوروبية مستقلة على إطلاق البشر، والقرار أول خطوة في مسار بياخد سنين",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/europe-astronaut-programme-vote-2026.html",
+   "title": "أوروبا تصوّت على برنامج رواد مستقل: 100 مليون بداية و10 مليار في 2028",
+   "archetype": "timeline"
+  },
+  "202612-19": {
+   "file": "202612-19.png",
+   "alt": "خط زمني لرحلة ستارلاينر-١: ناسا أعلنت ١٧ ديسمبر ٢٠٢٦ إن الرحلة مستهدفة ١٩ يناير ٢٠٢٧ الساعة ٢:٣٥ بعد الظهر بتوقيت الساحل الشرقي، على صاروخ أطلس ٥",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/19.html",
+   "title": "ستارلاينر راجع: إيه اللي بيتغير في رحلة 19 يناير؟",
+   "archetype": "timeline"
+  },
+  "202612-blog-post-16": {
+   "file": "202612-blog-post-16.png",
+   "alt": "جدول أربع حكايات قصيرة عن النجوم: كل واحدة بتخلص في ٥ لـ٧ دقايق، ومكتوبة جاهزة للقراءة بصوت عالي قبل النوم",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_16.html",
+   "title": "قصص أطفال قبل النوم قصيرة مكتوبة: أربع حكايات عن النجوم",
+   "archetype": "grid"
+  },
+  "sky-built-civilization": {
+   "file": "sky-built-civilization.png",
+   "alt": "خط زمني: ٢٤ ديسمبر ١٩٦٨، أبولو ٨ بتلف حوالين القمر، بيل أندرز بيصوّر الأرض وهي بتشرق فوق أفق القمر — صورة كوكبنا من برّه",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/sky-built-civilization.html",
+   "title": "السماء اللي بنت الحضارة: من تقويم الشهور للثانية الذرية",
+   "archetype": "timeline"
+  },
+  "celestial-navigation-stars": {
+   "file": "celestial-navigation-stars.png",
+   "alt": "سلم تلات خطوات لمعرفة المكان بالنجوم قبل GPS: تقيس زاوية النجم فوق الأفق، تقارنها برقم معروف، وتطلع خط العرض اللي انت فيه",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/celestial-navigation-stars.html",
+   "title": "إزاي كانوا بيعرفوا مكانهم في البحر بالنجوم؟",
+   "archetype": "ladder"
+  },
+  "andromeda-1612-first-galaxy": {
+   "file": "andromeda-1612-first-galaxy.png",
+   "alt": "بطاقة: في ١٥ ديسمبر ١٦١٢ وجّه سيمون ماريوس تلسكوبه لحتة في كوكبة المرأة المسلسلة كانت معروفة بمئات السنين باسم «السحابة الصغيرة» — وطلعت مجرة",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/andromeda-1612-first-galaxy.html",
+   "title": "الليلة اللي اتفتحت فيها السما: أندروميدا من سحابة لمجرة",
+   "archetype": "stat"
+  },
+  "202612-blog-post-11": {
+   "file": "202612-blog-post-11.png",
+   "alt": "مقارنة بين التوقع واللي بيحصل: المنطقي إن الأرض لما تحجب الشمس عن القمر يختفي، والواقع إن الضوء اللي بيوصل له وقتها ضوء شمس اتكسر في غلاف الأرض وبقى أحمر نحاسي",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_11.html",
+   "title": "القمر الأحمر وقت الخسوف: ليه لسه باين؟",
+   "archetype": "compare"
+  },
+  "202612-blog-post-10": {
+   "file": "202612-blog-post-10.png",
+   "alt": "مقارنة بين اللي الطفل شايفه واللي بيحصل: النجم نفسه بيطلع ضوء ثابت، والهوا اللي بينك وبينه بيكسر الضوء وبيحركه فبيبان كأنه بيغمز",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_10.html",
+   "title": "ليه النجوم بتلمع؟",
+   "archetype": "compare"
+  },
+  "202612-52": {
+   "file": "202612-52.png",
+   "alt": "بطاقة: قبل نحو ٥٢ ألف سنة، في سحابة ماجلان الكبرى، حصلت مواجهة جاذبية بين مجموعة من أضخم النجوم المعروفة في سديم الرتيلاء، وضوء الحدث لسه بيوصلنا",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/52.html",
+   "title": "قبل 52 ألف عام.. خمسة نجوم عملاقة تصادمت في سديم الرتيلاء وطُردت من عنقودها",
+   "archetype": "stat"
+  },
+  "7-10-02114833695": {
+   "file": "7-10-02114833695.png",
+   "alt": "جدول أول دفعة صور من تلسكوب نانسي جريس رومان: ٧ صور، وأكبر واحدة ١٠ جيجابكسل، وناسا بتقول إنها معاينة للمسوحات اللي جاية",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/7-10_02114833695.html",
+   "title": "تلسكوب رومان: أول 7 صور من الفضاء وأكبر واحدة 10 جيجابكسل",
+   "archetype": "grid"
+  },
+  "7-10": {
+   "file": "7-10.png",
+   "alt": "كارت حساب: القمر لما بيبان ضخم عند الأفق بيكون أبعد شويّة عن الراصد، مش أقرب — لأنك بتقيس من نقطة على سطح الأرض والقمر فوق راسك أقرب",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/7-10.html",
+   "title": "ليه القمر بيبان أكبر لما يكون عند الأفق؟",
+   "archetype": "worked"
+  },
+  "202612-2026": {
+   "file": "202612-2026.png",
+   "alt": "خط زمني لزخة شهب الجوزاء ٢٠٢٦: الفترة النشطة من ٤ لـ١٧ ديسمبر، والذروة ليلة ١٣/١٤ ديسمبر — والزخة مش الأغزر لكنها الأكتر انتظامًا",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/2026.html",
+   "title": "شهب الجوزاء 2026: ليلة 13/14 ديسمبر، ومنين جاية الزخة فعلًا",
+   "archetype": "timeline"
+  },
+  "202612-blog-post-07": {
+   "file": "202612-blog-post-07.png",
+   "alt": "جدول حكاية الجبار: تلات نجوم على خط واحد شبه متساويين في اللمعان، الإغريق شافوا فيهم صيّاد اسمه أوريون، والعرب سمّوا المجموعة «الجبار»، وفيهم نجم مستني ينفجر",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_07.html",
+   "title": "الجبار: التلات نجوم اللي على خط واحد، وحكاية نجم مستني ينفجر",
+   "archetype": "grid"
+  },
+  "pleiades-seven-sisters": {
+   "file": "pleiades-seven-sisters.png",
+   "alt": "مقارنة بين اللي الحكاية بتقوله واللي العين بتشوفه: الحكاية سبع أخوات، والعين المجردة بتشوف ستة — والسابعة باهتة لدرجة إنها بتختفي في السما العادية",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/pleiades-seven-sisters.html",
+   "title": "الثريا: سبع نجوم حكت عنها العرب قبل ما يبقى فيه تلسكوب",
+   "archetype": "compare"
+  },
+  "geminids-december-sky": {
+   "file": "geminids-december-sky.png",
+   "alt": "جدول حكاية ليلة الشهب: بطلها يوسف وجدّته اللي بتعرف مواعيد السما، والحكاية خيال لكن العلم اللي جواها حقيقي ومصادره في الآخر",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/geminids-december-sky.html",
+   "title": "حكاية يوسف والجدّة: ليلة الشهب — قصة للأطفال عن سماء ديسمبر",
+   "archetype": "grid"
+  },
+  "202612-blog-post-363": {
+   "file": "202612-blog-post-363.png",
+   "alt": "تلات كروت لحكاية السلحفاة جميلة: بترجع كل سنة لنفس الشاطئ، والشاطئ اتغير، والحكاية للأطفال من ٤ لـ٨ سنين وقراءتها بصوت عالي حوالي ٦ دقايق",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_363.html",
+   "title": "حكاية السلحفاة «جميلة»: الشاطئ اللي اتغير",
+   "archetype": "grid"
+  },
+  "202612-blog-post-695": {
+   "file": "202612-blog-post-695.png",
+   "alt": "تلات كروت لحكاية الأسد شبل: أبوه وعد بوعد، وشبل اتعلّم إن الوعد مش كلام، والحكاية للأطفال من ٤ لـ٨ سنين وقراءتها حوالي ٦ دقايق",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_695.html",
+   "title": "حكاية الأسد «شبل»: وعد الأب اللي ما اتوفّاش",
+   "archetype": "grid"
+  },
+  "202612-blog-post-498": {
+   "file": "202612-blog-post-498.png",
+   "alt": "تلات كروت لحكاية النملة سارة: كانت بتشتغل لوحدها دايمًا، ولما العصفورة طلبت منها العون اكتشفت إن الطلب مش ضعف، والحكاية للأطفال من ٤ لـ٨ سنين",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_498.html",
+   "title": "حكاية النملة «سارة»: الطلب مش ضعف",
+   "archetype": "grid"
+  },
+  "202612-blog-post-243": {
+   "file": "202612-blog-post-243.png",
+   "alt": "تلات كروت لحكاية الببغاء كوكو: كان بيكرر كل حاجة يسمعها من غير تفكير، والحكاية للأطفال من ٤ لـ٨ سنين وقراءتها حوالي ٧ دقايق",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_243.html",
+   "title": "حكاية الببغاء «كوكو»: الكلام من غير تفكير",
+   "archetype": "grid"
+  },
+  "202612-blog-post-658": {
+   "file": "202612-blog-post-658.png",
+   "alt": "جدول حكاية القرية اللي بتبني جسر: أربع شخصيات، كل واحدة ليها سبب مقنع إنها ما تشاركش، وده اللي بيخلي الحكاية قريبة من الحياة الحقيقية",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_658.html",
+   "title": "حكاية القرية اللي بتبني جسر: أربع أسباب للرفض",
+   "archetype": "grid"
+  },
+  "202612-blog-post-219": {
+   "file": "202612-blog-post-219.png",
+   "alt": "تلات كروت لحكاية الدب دبدوب: خايف من الضلمة، فبدأ يبعت رسايل للقمر، والحكاية للأطفال من ٤ لـ٨ سنين وقراءتها حوالي ٧ دقايق",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_219.html",
+   "title": "حكاية الدب «دبدوب»: رسايل للقمر والخوف من الضلمة",
+   "archetype": "grid"
+  },
+  "202612-blog-post-373": {
+   "file": "202612-blog-post-373.png",
+   "alt": "مقارنة بين اختيارين قدام الخباز: ياكل الرغيف الأخير دلوقتي، أو يخبّيه لغد مش مضمون — والحكاية بتخلّي الطفل يشوف نتيجة كل اختيار",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_373.html",
+   "title": "حكاية الخباز والرغيف الأخير: الكرم والادخار",
+   "archetype": "compare"
+  },
+  "202612-blog-post-284": {
+   "file": "202612-blog-post-284.png",
+   "alt": "تلات كروت لحكاية الغيمة ندى: خايفة تمطر في المكان الغلط، ففضلت ماشية في السما وهي محمّلة، والحكاية للأطفال من ٤ لـ٨ سنين",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_284.html",
+   "title": "حكاية الغيمة «ندى»: خوف المطر في المكان الغلط",
+   "archetype": "grid"
+  },
+  "202612-blog-post-797": {
+   "file": "202612-blog-post-797.png",
+   "alt": "جدول حكاية الفأر والبومة: الفأر حمل تلات أسئلة للبومة ورجع بثلاث إجابات ما كانتش زي المتوقع، وواحدة منهم مش بالكلام خالص",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_797.html",
+   "title": "حكاية الفأر والبومة: تلات إجابات مش زي المتوقع",
+   "archetype": "grid"
+  },
+  "202612-blog-post-03": {
+   "file": "202612-blog-post-03.png",
+   "alt": "سلم أربع محاولات للسلحفاة سلمى تستنى المطر الأول: كل مرة ييجي وهي مش موجودة، والحكاية بتخلّي المحاولات الفاشلة جزء من الطريق",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_03.html",
+   "title": "حكاية السلحفاة «سلمى»: المطر الأول",
+   "archetype": "ladder"
+  },
+  "202612-blog-post-02": {
+   "file": "202612-blog-post-02.png",
+   "alt": "مقارنة بين الأرنبين: نطّاط أرنب الوادي، وبندق الجديد اللي وصل مختلف — والحاجة اللي كانت بتبان عيب في بندق هي اللي أنقذت الاتنين في الآخر",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post_02.html",
+   "title": "حكاية الأرنب «نطّاط» و«بندق»: العيب اللي أنقذ",
+   "archetype": "compare"
+  },
+  "202612-blog-post": {
+   "file": "202612-blog-post.png",
+   "alt": "تلات كروت لحكاية الثعلب سراج: كسر إبريق جدّته وخاف يقول، والحكاية مش عن الكذب — هي عن الخوف اللي بيخلي الطفل يكذب",
+   "post": "https://hekayat-alnojoom.blogspot.com/2026/12/blog-post.html",
+   "title": "حكاية الثعلب «سراج»: الخوف اللي بيخلي الطفل يكذب",
+   "archetype": "grid"
+  }
+ }
+}
