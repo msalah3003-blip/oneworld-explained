@@ -1,7 +1,7 @@
 {
  "blog": "little-hearts-world-tv",
  "base": "https://msalah3003-blip.github.io/oneworld-explained/img/little-hearts-world-tv/",
- "count": 47,
+ "count": 51,
  "images": {
   "202612-pdf-01679667296": {
    "file": "202612-pdf-01679667296.png",
@@ -331,6 +331,30 @@
    "post": "https://little-hearts-world-tv.blogspot.com/2026/12/blog-post.html",
    "title": "الأسد ملك الغابة: حقائق ممتعة ترويها لطفلك قبل النوم",
    "archetype": "compare"
+  },
+  "harf-haa": {
+   "file": "harf-haa.png",
+   "alt": "",
+   "source": "channels-agent",
+   "post": ""
+  },
+  "harf-khaa": {
+   "file": "harf-khaa.png",
+   "alt": "",
+   "source": "channels-agent",
+   "post": ""
+  },
+  "harf-daal": {
+   "file": "harf-daal.png",
+   "alt": "",
+   "source": "channels-agent",
+   "post": ""
+  },
+  "harf-dhaal": {
+   "file": "harf-dhaal.png",
+   "alt": "",
+   "source": "channels-agent",
+   "post": ""
   }
  }
 }
