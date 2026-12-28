@@ -1,7 +1,7 @@
 {
  "blog": "bazaker-sah",
  "base": "https://msalah3003-blip.github.io/oneworld-explained/img/bazaker-sah/",
- "count": 60,
+ "count": 64,
  "images": {
   "202612-blog-post-407": {
    "file": "202612-blog-post-407.png",
@@ -422,6 +422,34 @@
    "post": "https://bazaker-sah.blogspot.com/2026/12/blog-post.html",
    "title": "لماذا تنسى ما ذاكرته؟ منحنى النسيان وحل المراجعة المتباعدة",
    "archetype": "timeline"
+  },
+  "202612-exam-1sec-biology-2017": {
+   "file": "exam-1sec-biology-2017.png",
+   "alt": "ثلاث بطاقات لورقة امتحان الأحياء أولى ثانوي ٢٠١٧/٢٠١٨ إدارة قليوب: الورقة صفحتان وساعتان، والأسئلة ثلاثة بإجمالي ١٢ بندًا، وكلها على الخلية والوراثة والمناعة",
+   "post": "https://bazaker-sah.blogspot.com/2026/12/exam-1sec-biology-2017.html",
+   "title": "ورقة امتحان الأحياء — أولى ثانوي ٢٠١٧/٢٠١٨ (القليوبية · قليوب)",
+   "archetype": "cards"
+  },
+  "202612-exam-1sec-physics-2017": {
+   "file": "exam-1sec-physics-2017.png",
+   "alt": "ثلاث بطاقات لورقة امتحان الفيزياء أولى ثانوي ٢٠١٧/٢٠١٨ إدارة طوخ: الورقة صفحتان وساعتان، وفيها خمسة أسئلة معروضة مطلوب أربعة منها فقط، وكلها على القياس والحركة والطاقة",
+   "post": "https://bazaker-sah.blogspot.com/2026/12/exam-1sec-physics-2017.html",
+   "title": "ورقة امتحان الفيزياء — أولى ثانوي ٢٠١٧/٢٠١٨ (القليوبية · طوخ)",
+   "archetype": "cards"
+  },
+  "202612-exam-1sec-algtrig-model-2018": {
+   "file": "exam-1sec-algtrig-model-2018.png",
+   "alt": "ثلاث بطاقات لنموذج الوزارة الاسترشادي في الجبر وحساب المثلثات لطلاب الدمج أولى ثانوي ٢٠١٨/٢٠١٩: الورقة صفحتان، وأربعة أسئلة كل سؤال خمسة بنود، والإجابة في نفس الورقة",
+   "post": "https://bazaker-sah.blogspot.com/2026/12/exam-1sec-algtrig-model-2018.html",
+   "title": "نموذج الوزارة — الجبر وحساب المثلثات لغات، أولى ثانوي ٢٠١٨/٢٠١٩",
+   "archetype": "cards"
+  },
+  "202612-exam-1sec-arabic1-2017": {
+   "file": "exam-1sec-arabic1-2017.png",
+   "alt": "ثلاث بطاقات لورقة اللغة العربية الأولى أولى ثانوي ٢٠١٧/٢٠١٨ إدارة قليوب: الورقة صفحتان وساعة ونصف، والأسئلة في التعبير والقراءة فقط بلا نحو ولا قواعد، والنحو في الورقة الثانية",
+   "post": "https://bazaker-sah.blogspot.com/2026/12/exam-1sec-arabic1-2017.html",
+   "title": "ورقة امتحان العربي (الورقة الأولى) — أولى ثانوي ٢٠١٧/٢٠١٨ (قليوب)",
+   "archetype": "cards"
   }
  }
 }
