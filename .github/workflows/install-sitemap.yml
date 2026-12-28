@@ -14,10 +14,11 @@ jobs:
           import hashlib, subprocess, pathlib, sys
           path, fid = 'sitemap.xml', '1mFvxQ_lKn2MfjzPBXar3WYE0l5n-i6H7'
           want = '67771596877cf447a4eacec5680fcbe62961b970ef00e65d6c57540dbd45b960'
-          url = 'https://drive.google.com/uc?export=download&id=' + fid
+          url = 'https://drive.usercontent.google.com/download?id=' + fid + '&export=download&confirm=t'
           data = subprocess.run(['curl', '-sL', url], capture_output=True).stdout
           got = hashlib.sha256(data).hexdigest()
           print(path, len(data), 'bytes', got[:16], 'OK' if got == want else 'MISMATCH')
+              if len(data) < 2000 or b'<html' in data[:200].lower(): print('HEAD:', data[:200])
           if got != want:
               sys.exit('sha256 mismatch')
           pathlib.Path(path).write_bytes(data)
