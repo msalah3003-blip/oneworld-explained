@@ -56,6 +56,7 @@ SECTIONS = {
  'drafts':             ('عالم واحد',          '#4cc9f0', 'ar'),
 }
 DEFAULT = ('عالم واحد', '#93a6bd', 'ar')
+RATIOS = {'wide': (1200, 630), '16x9': (1200, 675), 'square': (1200, 1200)}
 
 def ring(accent, size=300, n=10):
     cx=cy=size/2; R=size*0.40; r=size*0.052
@@ -96,7 +97,7 @@ def wrap(title, per_line):
     if cur: lines.append(cur)
     return lines[:3]
 
-def build(section, title, out, sub_override=None):
+def build(section, title, out, sub_override=None, ratio='wide', legible=False):
     font_href, remote_fonts = check_fonts()
     name, accent, lang = SECTIONS.get(section, DEFAULT)
     rtl = lang=='ar'; d='rtl' if rtl else 'ltr'
@@ -112,31 +113,53 @@ def build(section, title, out, sub_override=None):
     if len(lines)==3 and tsize>60: tsize=60
     if len(lines)>=3 and longest>22: tsize=52
     fam = "'IBM Plex Sans Arabic'"
-    side = ("right:64px;text-align:right" if rtl else "left:64px;text-align:left")
-    fig = ("left:74px" if rtl else "right:74px")
-    bar = ("margin:20px 0 18px auto" if rtl else "margin:20px auto 18px 0")
-    top = ("right:64px" if rtl else "left:64px")
+    W,H = RATIOS[ratio]
+    k = W/1200.0                      # everything below is authored at 1200 wide
+    def px(v): return max(9,int(round(v*k)))
+    square = ratio=='square'
+    tsize = int(tsize*k*(1.18 if square else 1.0))
+    if legible:                        # small cards get type that survives the shrink
+        tsize = int(tsize*1.55)
+    side = ("right:%dpx;text-align:right" % px(64) if rtl else "left:%dpx;text-align:left" % px(64))
+    top  = ("right:%dpx" % px(64) if rtl else "left:%dpx" % px(64))
+    fig_size = int(300*k*(0.80 if square else 1.0))
+    if square:
+        # square: the mark sits centred at the top, the headline centred under it
+        fig_size = int(240*k)
+        art_top = px(470); art_w = W - px(140)
+        fig_top = px(150)
+        fig_side = "left:50%%;margin-left:-%dpx" % (fig_size//2)
+        side = "left:%dpx;right:%dpx;text-align:center" % (px(80),px(80))
+        bar_m = "margin:%dpx auto %dpx auto" % (px(22),px(20))
+        sub_max = art_w
+        tsize = int(tsize*1.34)
+    else:
+        art_top = px(158); art_w = int(752*k)
+        fig_top = px(165)
+        fig_side = ("left:%dpx" % px(74) if rtl else "right:%dpx" % px(74))
+        bar_m = "margin:%dpx 0 %dpx auto" % (px(20),px(18)) if rtl else "margin:%dpx auto %dpx 0" % (px(20),px(18))
+        sub_max = int(700*k)
     html=f"""<!doctype html><html lang='{lang}' dir='{d}'><head><meta charset='utf-8'>
 <link rel='stylesheet' href='{font_href}'>
 <style>
  *{{margin:0;padding:0;box-sizing:border-box}}
- html,body{{width:1200px;height:630px;overflow:hidden}}
+ html,body{{width:{W}px;height:{H}px;overflow:hidden}}
  body{{background:{BG};color:{INK};font-family:{fam},sans-serif;direction:{d};position:relative}}
- .glow{{position:absolute;width:820px;height:820px;border-radius:50%;
-   background:radial-gradient(circle,{accent}26 0%,transparent 62%);left:-180px;top:-110px}}
- .top{{position:absolute;top:50px;{top};display:flex;align-items:center;gap:12px;white-space:nowrap}}
- .dots{{display:flex;gap:6px}}
- .dots i{{width:9px;height:9px;border-radius:50%;display:block}}
- .mark{{font-size:22px;color:{MUT};font-weight:600;padding:0 6px}}
- .art{{position:absolute;top:158px;{side};width:752px}}
+ .glow{{position:absolute;width:{int(820*k)}px;height:{int(820*k)}px;border-radius:50%;
+   background:radial-gradient(circle,{accent}26 0%,transparent 62%);left:-{int(180*k)}px;top:-{int(110*k)}px}}
+ .top{{position:absolute;top:{px(50)}px;{top};display:flex;align-items:center;gap:{px(12)}px;white-space:nowrap}}
+ .dots{{display:flex;gap:{px(6)}px}}
+ .dots i{{width:{px(9)}px;height:{px(9)}px;border-radius:50%;display:block}}
+ .mark{{font-size:{px(22)}px;color:{MUT};font-weight:600;padding:0 {px(6)}px}}
+ .art{{position:absolute;top:{art_top}px;{side};width:{art_w}px}}
  h1{{font-size:{tsize}px;line-height:1.2;font-weight:600;color:#fff}}
- .bar{{height:6px;width:112px;background:{accent};border-radius:4px;{bar}}}
- .sub{{margin-top:22px;font-size:27px;line-height:1.45;color:{MUT};max-width:700px;{'margin-left:auto' if rtl else ''}}}
- .fig{{position:absolute;top:165px;{fig};width:300px;height:300px}}
- .foot{{position:absolute;bottom:44px;left:64px;right:64px;display:flex;justify-content:space-between;
-        align-items:flex-end;border-top:1px solid #1e2a3c;padding-top:16px}}
- .dom{{font-size:19px;color:#7f92a8}}
- .latin{{font-size:15px;letter-spacing:.34em;color:#7f92a8;text-transform:uppercase}}
+ .bar{{height:{max(4,px(6))}px;width:{int(112*k)}px;background:{accent};border-radius:4px;{bar_m}}}
+ .sub{{margin-top:{px(22)}px;font-size:{int(27*k*(1.1 if legible else 1.0))}px;line-height:1.45;color:{MUT};max-width:{sub_max}px;{'margin-left:auto;margin-right:auto' if square else ('margin-left:auto' if rtl else '')}}}
+ .fig{{position:absolute;top:{fig_top}px;{fig_side};width:{fig_size}px;height:{fig_size}px}}
+ .foot{{position:absolute;bottom:{px(44)}px;left:{px(64)}px;right:{px(64)}px;display:flex;justify-content:space-between;
+        align-items:flex-end;border-top:1px solid #1e2a3c;padding-top:{px(16)}px}}
+ .dom{{font-size:{px(19)}px;color:#7f92a8}}
+ .latin{{font-size:{px(15)}px;letter-spacing:.34em;color:#7f92a8;text-transform:uppercase}}
 </style></head><body>
 <div class='glow'></div>
 <div class='top'><div class='dots'>
@@ -144,32 +167,32 @@ def build(section, title, out, sub_override=None):
  <i style='background:#ffd166'></i><i style='background:#8b7cff'></i><i style='background:#ff9f68'></i>
 </div><div class='mark'>{name}</div></div>
 <div class='art'><h1>{'<br>'.join(lines)}</h1><div class='bar'></div>{('<div class="sub">%s</div>' % sub) if sub else ''}</div>
-<div class='fig'>{ring(accent)}</div>
+<div class='fig'>{ring(accent, size=fig_size)}</div>
 <div class='foot'><span class='latin'>One World Explained</span><span class='dom'>{name}</span></div>
 </body></html>"""
     hp=os.path.join('/tmp','ogcard_'+os.path.basename(out)+'.html'); open(hp,'w',encoding='utf-8').write(html)
     cmd=[find_chrome(),'--headless=new','--disable-gpu','--no-sandbox','--hide-scrollbars',
-         '--allow-file-access-from-files','--force-device-scale-factor=1','--window-size=1200,630']
+         '--allow-file-access-from-files','--force-device-scale-factor=1','--window-size=%d,%d'%(W,H)]
     if remote_fonts:
         cmd.append('--virtual-time-budget=8000')
     cmd += ['--screenshot='+out,'file://'+os.path.abspath(hp)]
     subprocess.run(cmd,capture_output=True,timeout=120)
-    verify_card(out, title)
+    verify_card(out, title, W, H)
     return out, lines
 
 
-def verify_card(path, title):
+def verify_card(path, title, want_w=1200, want_h=630):
     """Refuse to hand back a blank or textless card."""
     from PIL import Image
     if not os.path.exists(path):
         raise SystemExit('og_template: the browser produced no file at %s' % path)
     im = Image.open(path).convert('RGB')
-    if im.size != (1200, 630):
-        raise SystemExit('og_template: %s is %s, not 1200x630' % (path, im.size))
+    if im.size != (want_w, want_h):
+        raise SystemExit('og_template: %s is %s, expected %s' % (path, im.size, (want_w, want_h)))
     # the headline is white on #0b1220; a missing font renders far too little of it
-    box = im.crop((300, 120, 1180, 470))
+    box = im.crop((int(want_w*0.25), int(want_h*0.19), want_w-20, int(want_h*0.75)))
     bright = sum(1 for p in box.getdata() if p[0] > 200 and p[1] > 200 and p[2] > 200)
-    if bright < 4000:
+    if bright < max(600, int(4000*(want_w/1200.0)*(want_h/630.0)*0.5)):
         raise SystemExit('og_template: %s has almost no headline text (%d bright px) - '
                          'the font did not load; refusing to emit a half card' % (path, bright))
 
@@ -201,6 +224,9 @@ if __name__=='__main__':
     ap.add_argument('--out',help='defaults to <repo>/img/<section>/og1200/<slug>.png')
     ap.add_argument('--slug',help='post slug; writes <repo>/img/<section>/og1200/<slug>.png')
     ap.add_argument('--sub',help='subtitle line; when given the title is used as the headline verbatim')
+    ap.add_argument('--ratio',default='wide',choices=['wide','16x9','square'],help='wide=1200x630, 16x9=1200x675, square=1200x1200')
+    ap.add_argument('--legible',action='store_true',help='bigger type for small thumbnails (400px wide)')
+    ap.add_argument('--webp',action='store_true',help='also write <slug>-400/-800/-1200.webp next to the PNG')
     ap.add_argument('--manifest',help='defaults to <repo>/og-manifest.json')
     ap.add_argument('--feed',action='store_true',help='batch: every recent post without a card')
     ap.add_argument('--limit',type=int,default=10)
@@ -214,7 +240,7 @@ if __name__=='__main__':
         outdir=os.path.join(a.repo,'img',a.section,'og1200'); os.makedirs(outdir,exist_ok=True)
         dst=a.out or os.path.join(outdir,a.slug+'.png')
         os.makedirs(os.path.dirname(dst),exist_ok=True)
-        build(a.section,a.title,dst,a.sub)
+        build(a.section,a.title,dst,a.sub,a.ratio,a.legible)
         im=Image.open(dst).convert('RGB').quantize(colors=160, method=Image.MEDIANCUT, dither=Image.NONE)
         im.save(dst,'PNG',optimize=True)
         size=os.path.getsize(dst)
@@ -227,6 +253,13 @@ if __name__=='__main__':
                              'title':a.title,'generated':datetime.date.today().isoformat(),'bytes':size})
         man['cards'].sort(key=lambda c:(c['blog'],c['slug']))
         json.dump(man,open(a.manifest,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
+        if a.webp:
+            base=os.path.splitext(dst)[0]
+            im2=Image.open(dst).convert('RGB')
+            for w in (1200,800,400):
+                h=round(im2.height*w/im2.width)
+                o=im2.resize((w,h),Image.LANCZOS)
+                o.save('%s-%d.webp'%(base,w),'WEBP',quality=82,method=6)
         print('ok %s %d bytes'%(dst,size))
     elif a.feed:
         for slug,st in feed_batch(a.section,a.limit,a.repo,a.dry):
@@ -234,5 +267,5 @@ if __name__=='__main__':
     else:
         out=a.out or os.path.join(a.repo,'img',a.section,'og1200',(a.slug or 'card')+'.png')
         os.makedirs(os.path.dirname(out),exist_ok=True)
-        p,lines=build(a.section,a.title,out,a.sub)
+        p,lines=build(a.section,a.title,out,a.sub,a.ratio,a.legible)
         print(('ok ' if os.path.exists(p) else 'FAIL ')+p, '| lines:', lines)
