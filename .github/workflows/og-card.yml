@@ -1,0 +1,60 @@
+name: og card
+# Renders one share card from an article title and commits it with the manifest.
+# The renderer is a real browser because the template is HTML/CSS with RTL text;
+# fonts come from the Google Fonts CDN, and og_template.py refuses to emit a card
+# when the headline text did not render.
+on:
+  workflow_dispatch:
+    inputs:
+      section:
+        description: blog/section slug (or "drafts")
+        required: true
+      slug:
+        description: post slug; the card lands at img/<section>/og1200/<slug>.png
+        required: true
+      title:
+        description: article title
+        required: true
+      sub:
+        description: optional subtitle line
+        required: false
+        default: ''
+permissions:
+  contents: write
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: browser
+        run: |
+          python -m pip install --quiet pillow playwright
+          python -m playwright install --with-deps chromium
+      - name: render
+        env:
+          SECTION: ${{ inputs.section }}
+          SLUG: ${{ inputs.slug }}
+          TITLE: ${{ inputs.title }}
+          SUB: ${{ inputs.sub }}
+        run: |
+          python tools/og_template.py --section "$SECTION" --slug "$SLUG" --title "$TITLE" --sub "$SUB"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: og-card-${{ inputs.slug }}
+          path: img/${{ inputs.section }}/og1200/${{ inputs.slug }}.png
+      - name: commit
+        env:
+          SECTION: ${{ inputs.section }}
+          SLUG: ${{ inputs.slug }}
+        run: |
+          git config user.name "og-card"
+          git config user.email "349231611+msalah3003-blip@users.noreply.github.com"
+          git add "img/$SECTION/og1200/$SLUG.png" og-manifest.json
+          git diff --staged --quiet && exit 0
+          git commit -q -m "og: card for $SLUG
+
+          Agent: الصور والجرافيك - وكيل رقم 120 (agent-01MAV3WBGARPRT2A82EDW88SJY)"
+          git push
