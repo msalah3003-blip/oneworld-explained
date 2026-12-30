@@ -97,7 +97,7 @@ def wrap(title, per_line):
     if cur: lines.append(cur)
     return lines[:3]
 
-def build(section, title, out, sub_override=None, ratio='wide', legible=False):
+def build(section, title, out, sub_override=None, ratio='wide', legible=False, crop_safe=False):
     font_href, remote_fonts = check_fonts()
     name, accent, lang = SECTIONS.get(section, DEFAULT)
     rtl = lang=='ar'; d='rtl' if rtl else 'ltr'
@@ -117,13 +117,31 @@ def build(section, title, out, sub_override=None, ratio='wide', legible=False):
     k = W/1200.0                      # everything below is authored at 1200 wide
     def px(v): return max(9,int(round(v*k)))
     square = ratio=='square'
+    cropsafe = (ratio=='wide' and crop_safe)
     tsize = int(tsize*k*(1.18 if square else 1.0))
     if legible:                        # small cards get type that survives the shrink
         tsize = int(tsize*1.55)
     side = ("right:%dpx;text-align:right" % px(64) if rtl else "left:%dpx;text-align:left" % px(64))
     top  = ("right:%dpx" % px(64) if rtl else "left:%dpx" % px(64))
     fig_size = int(300*k*(0.80 if square else 1.0))
-    if square:
+    if cropsafe:
+        # everything a centre-crop to 1:1 or 3:2 must keep lives inside 630px
+        safe = 520
+        art_w = safe; art_top = None
+        side = "left:%dpx;right:%dpx;text-align:center" % ((W-safe)//2, (W-safe)//2)
+        fig_size = int(190*k)
+        fig_side = ("left:%dpx" % px(28) if rtl else "right:%dpx" % px(28))
+        fig_top = px(230)
+        bar_m = "margin:%dpx auto %dpx auto" % (px(18),px(16))
+        sub_max = safe
+        per = 13
+        lines = wrap(head, per)
+        while len(lines) > 4:
+            per += 2; lines = wrap(head, per)
+        longest = max(len(l) for l in lines)
+        tsize = 62 if longest<=11 else (56 if longest<=14 else (50 if longest<=17 else 44))
+        if legible: tsize = int(tsize*1.12)
+    elif square:
         # square: the mark sits centred at the top, the headline centred under it
         fig_size = int(240*k)
         art_top = px(470); art_w = W - px(140)
@@ -151,10 +169,10 @@ def build(section, title, out, sub_override=None, ratio='wide', legible=False):
  .dots{{display:flex;gap:{px(6)}px}}
  .dots i{{width:{px(9)}px;height:{px(9)}px;border-radius:50%;display:block}}
  .mark{{font-size:{px(22)}px;color:{MUT};font-weight:600;padding:0 {px(6)}px}}
- .art{{position:absolute;top:{art_top}px;{side};width:{art_w}px}}
+ .art{{position:absolute;{('top:%dpx;bottom:%dpx;display:flex;flex-direction:column;justify-content:center;' % (px(96),px(104))) if crop_safe else ('top:%dpx;' % art_top)}{side};width:{art_w}px}}
  h1{{font-size:{tsize}px;line-height:1.2;font-weight:600;color:#fff}}
  .bar{{height:{max(4,px(6))}px;width:{int(112*k)}px;background:{accent};border-radius:4px;{bar_m}}}
- .sub{{margin-top:{px(22)}px;font-size:{int(27*k*(1.1 if legible else 1.0))}px;line-height:1.45;color:{MUT};max-width:{sub_max}px;{'margin-left:auto;margin-right:auto' if square else ('margin-left:auto' if rtl else '')}}}
+ .sub{{-webkit-line-clamp:2;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;margin-top:{px(22)}px;font-size:{int(27*k*(1.1 if legible else 1.0))}px;line-height:1.45;color:{MUT};max-width:{sub_max}px;{'margin-left:auto;margin-right:auto' if (square or crop_safe) else ('margin-left:auto' if rtl else '')}}}
  .fig{{position:absolute;top:{fig_top}px;{fig_side};width:{fig_size}px;height:{fig_size}px}}
  .foot{{position:absolute;bottom:{px(44)}px;left:{px(64)}px;right:{px(64)}px;display:flex;justify-content:space-between;
         align-items:flex-end;border-top:1px solid #1e2a3c;padding-top:{px(16)}px}}
@@ -226,6 +244,8 @@ if __name__=='__main__':
     ap.add_argument('--sub',help='subtitle line; when given the title is used as the headline verbatim')
     ap.add_argument('--ratio',default='wide',choices=['wide','16x9','square'],help='wide=1200x630, 16x9=1200x675, square=1200x1200')
     ap.add_argument('--legible',action='store_true',help='bigger type for small thumbnails (400px wide)')
+    ap.add_argument('--crop-safe',dest='crop_safe',action='store_true',
+                    help='keep the headline inside the 630px centre so a 1:1 or 3:2 crop keeps it whole')
     ap.add_argument('--webp',action='store_true',help='also write <slug>-400/-800/-1200.webp next to the PNG')
     ap.add_argument('--manifest',help='defaults to <repo>/og-manifest.json')
     ap.add_argument('--feed',action='store_true',help='batch: every recent post without a card')
@@ -240,7 +260,7 @@ if __name__=='__main__':
         outdir=os.path.join(a.repo,'img',a.section,'og1200'); os.makedirs(outdir,exist_ok=True)
         dst=a.out or os.path.join(outdir,a.slug+'.png')
         os.makedirs(os.path.dirname(dst),exist_ok=True)
-        build(a.section,a.title,dst,a.sub,a.ratio,a.legible)
+        build(a.section,a.title,dst,a.sub,a.ratio,a.legible,a.crop_safe)
         im=Image.open(dst).convert('RGB').quantize(colors=160, method=Image.MEDIANCUT, dither=Image.NONE)
         im.save(dst,'PNG',optimize=True)
         size=os.path.getsize(dst)
@@ -267,5 +287,5 @@ if __name__=='__main__':
     else:
         out=a.out or os.path.join(a.repo,'img',a.section,'og1200',(a.slug or 'card')+'.png')
         os.makedirs(os.path.dirname(out),exist_ok=True)
-        p,lines=build(a.section,a.title,out,a.sub,a.ratio,a.legible)
+        p,lines=build(a.section,a.title,out,a.sub,a.ratio,a.legible,a.crop_safe)
         print(('ok ' if os.path.exists(p) else 'FAIL ')+p, '| lines:', lines)
